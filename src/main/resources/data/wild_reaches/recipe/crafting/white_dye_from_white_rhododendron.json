@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "config": "wild_reaches:arctic_flowers",
+      "type": "wild_reaches:config"
+    }
+  ],
+  "group": "white_dye",
+  "ingredients": [
+    {
+      "item": "wild_reaches:white_rhododendron"
+    }
+  ],
+  "result": {
+    "count": 2,
+    "id": "minecraft:white_dye"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

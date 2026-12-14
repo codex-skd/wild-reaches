@@ -1,0 +1,29 @@
+{
+  "neoforge:conditions": [
+    {
+      "config": "wild_reaches:vanilla_foods",
+      "type": "wild_reaches:config"
+    }
+  ],
+  "ingredients": [
+    {
+      "item": "minecraft:kelp"
+    },
+    {
+      "item": "minecraft:kelp"
+    },
+    {
+      "item": "minecraft:kelp"
+    },
+    {
+      "item": "minecraft:kelp"
+    },
+    {
+      "item": "minecraft:bowl"
+    }
+  ],
+  "result": {
+    "id": "wild_reaches:kelp_soup"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

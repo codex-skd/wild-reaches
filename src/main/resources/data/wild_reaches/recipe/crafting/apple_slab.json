@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "config": "wild_reaches:apple",
+      "type": "wild_reaches:config"
+    }
+  ],
+  "key": {
+    "P": {
+      "item": "wild_reaches:apple_planks"
+    }
+  },
+  "pattern": [
+    "PPP"
+  ],
+  "result": {
+    "count": 6,
+    "id": "wild_reaches:apple_slab"
+  },
+  "type": "minecraft:crafting_shaped"
+}

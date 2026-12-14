@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#wild_reaches:caribou_moss_biomes",
+  "features": "wild_reaches:caribou_moss",
+  "step": "vegetal_decoration"
+}

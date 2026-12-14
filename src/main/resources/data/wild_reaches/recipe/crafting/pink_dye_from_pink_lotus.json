@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "config": "wild_reaches:lotus",
+      "type": "wild_reaches:config"
+    }
+  ],
+  "group": "pink_dye",
+  "ingredients": [
+    {
+      "item": "wild_reaches:pink_lotus"
+    }
+  ],
+  "result": {
+    "id": "minecraft:pink_dye"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

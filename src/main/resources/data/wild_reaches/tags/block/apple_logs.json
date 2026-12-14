@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "wild_reaches:apple_log",
+    "wild_reaches:stripped_apple_log",
+    "wild_reaches:apple_wood",
+    "wild_reaches:stripped_apple_wood"
+  ]
+}

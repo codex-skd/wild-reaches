@@ -1,0 +1,38 @@
+{
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "wild_reaches:crafting/light_gray_dye_from_yellow_primrose"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_yellow_primrose": {
+      "conditions": {
+        "items": [
+          {
+            "items": "wild_reaches:yellow_primrose"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "neoforge:conditions": [
+    {
+      "config": "wild_reaches:forest_flowers",
+      "type": "wild_reaches:config"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "requirements": [
+    [
+      "has_yellow_primrose",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "wild_reaches:crafting/light_gray_dye_from_yellow_primrose"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "config": "wild_reaches:larch",
+      "type": "wild_reaches:config"
+    }
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:stick"
+    },
+    "P": {
+      "item": "wild_reaches:larch_planks"
+    }
+  },
+  "pattern": [
+    "#P#",
+    "#P#"
+  ],
+  "result": {
+    "id": "wild_reaches:larch_fence_gate"
+  },
+  "type": "minecraft:crafting_shaped"
+}

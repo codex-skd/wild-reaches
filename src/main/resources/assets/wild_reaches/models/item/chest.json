@@ -1,0 +1,6 @@
+{
+  "parent": "builtin/entity",
+  "textures": {
+    "particle": "wild_reaches:block/apple_planks"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "type": "minecraft:random_patch",
+  "config": {
+    "feature": {
+      "feature": {
+        "type": "minecraft:simple_block",
+        "config": {
+          "to_place": {
+            "type": "minecraft:dual_noise_provider",
+            "variety": {
+              "min_inclusive": 1,
+              "max_inclusive": 3
+            },
+            "slow_noise": {
+              "firstOctave": -10,
+              "amplitudes": [1.0]
+            },
+            "slow_scale": 1.0,
+            "seed": 2345,
+            "noise": {
+              "firstOctave": -3,
+              "amplitudes": [1.0]
+            },
+            "scale": 1.0,
+            "states": [
+              {
+                "Name": "wild_reaches:heather"
+              },
+              {
+                "Name": "minecraft:short_grass"
+              },
+              {
+                "Name": "wild_reaches:fireweed"
+              },
+              {
+                "Name": "minecraft:fern"
+              }
+            ]
+          }
+        }
+      },
+      "placement": [
+        {
+          "type": "minecraft:block_predicate_filter",
+          "predicate": {
+            "type": "minecraft:matching_blocks",
+            "blocks": "minecraft:air"
+          }
+        }
+      ]
+    },
+    "tries": 96,
+    "xz_spread": 6,
+    "y_spread": 2
+  }
+}

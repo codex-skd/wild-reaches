@@ -1,0 +1,6 @@
+{
+  "parent": "wild_reaches:block/post",
+  "textures": {
+    "texture": "wild_reaches:block/larch_log"
+  }
+}

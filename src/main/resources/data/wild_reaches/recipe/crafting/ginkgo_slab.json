@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "config": "wild_reaches:ginkgo",
+      "type": "wild_reaches:config"
+    }
+  ],
+  "key": {
+    "P": {
+      "item": "wild_reaches:ginkgo_planks"
+    }
+  },
+  "pattern": [
+    "PPP"
+  ],
+  "result": {
+    "count": 6,
+    "id": "wild_reaches:ginkgo_slab"
+  },
+  "type": "minecraft:crafting_shaped"
+}

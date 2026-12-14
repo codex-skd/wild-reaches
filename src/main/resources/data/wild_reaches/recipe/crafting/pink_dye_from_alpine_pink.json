@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "config": "wild_reaches:alpine_flowers",
+      "type": "wild_reaches:config"
+    }
+  ],
+  "group": "pink_dye",
+  "ingredients": [
+    {
+      "item": "wild_reaches:alpine_pink"
+    }
+  ],
+  "result": {
+    "id": "minecraft:pink_dye"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,38 @@
+{
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "wild_reaches:crafting/white_dye_from_white_dryad"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_white_dryad": {
+      "conditions": {
+        "items": [
+          {
+            "items": "wild_reaches:white_dryad"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "neoforge:conditions": [
+    {
+      "config": "wild_reaches:arctic_flowers",
+      "type": "wild_reaches:config"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "requirements": [
+    [
+      "has_white_dryad",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "wild_reaches:crafting/white_dye_from_white_dryad"
+    ]
+  }
+}

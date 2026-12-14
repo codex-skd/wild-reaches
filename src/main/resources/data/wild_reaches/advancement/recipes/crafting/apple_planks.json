@@ -1,0 +1,38 @@
+{
+  "criteria": {
+    "has_any_apple_logs": {
+      "conditions": {
+        "items": [
+          {
+            "tag": "wild_reaches:apple_logs"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "wild_reaches:crafting/apple_planks"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "neoforge:conditions": [
+    {
+      "config": "wild_reaches:apple",
+      "type": "wild_reaches:config"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "requirements": [
+    [
+      "has_any_apple_logs",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "wild_reaches:crafting/apple_planks"
+    ]
+  }
+}

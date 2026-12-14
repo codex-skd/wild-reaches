@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "config": "wild_reaches:arctic_flowers",
+      "type": "wild_reaches:config"
+    }
+  ],
+  "group": "pink_dye",
+  "ingredients": [
+    {
+      "item": "wild_reaches:heather"
+    }
+  ],
+  "result": {
+    "id": "minecraft:pink_dye"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

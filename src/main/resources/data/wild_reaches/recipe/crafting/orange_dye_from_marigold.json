@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "config": "wild_reaches:savanna_flowers",
+      "type": "wild_reaches:config"
+    }
+  ],
+  "group": "orange_dye",
+  "ingredients": [
+    {
+      "item": "wild_reaches:marigold"
+    }
+  ],
+  "result": {
+    "id": "minecraft:orange_dye"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

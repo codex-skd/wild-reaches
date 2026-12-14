@@ -1,0 +1,38 @@
+{
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "wild_reaches:crafting/yellow_dye_from_water_flag"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_water_flag": {
+      "conditions": {
+        "items": [
+          {
+            "items": "wild_reaches:water_flag"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "neoforge:conditions": [
+    {
+      "config": "wild_reaches:swamp_flowers",
+      "type": "wild_reaches:config"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "requirements": [
+    [
+      "has_water_flag",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "wild_reaches:crafting/yellow_dye_from_water_flag"
+    ]
+  }
+}

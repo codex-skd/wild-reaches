@@ -1,0 +1,29 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:and",
+      "values": [
+        {
+          "config": "wild_reaches:mossy_gravel",
+          "type": "wild_reaches:config"
+        },
+        {
+          "config": "wild_reaches:hanging_moss",
+          "type": "wild_reaches:config"
+        }
+      ]
+    }
+  ],
+  "ingredients": [
+    {
+      "item": "minecraft:gravel"
+    },
+    {
+      "item": "wild_reaches:hanging_moss"
+    }
+  ],
+  "result": {
+    "id": "wild_reaches:mossy_gravel"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

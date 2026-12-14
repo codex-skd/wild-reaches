@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "wild_reaches:apple_wall_sign",
+    "wild_reaches:hazel_wall_sign",
+    "wild_reaches:larch_wall_sign",
+    "wild_reaches:ginkgo_wall_sign"
+  ]
+}

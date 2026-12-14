@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "config": "wild_reaches:ginkgo",
+      "type": "wild_reaches:config"
+    }
+  ],
+  "key": {
+    "P": {
+      "item": "wild_reaches:ginkgo_planks"
+    }
+  },
+  "pattern": [
+    "P  ",
+    "PP ",
+    "PPP"
+  ],
+  "result": {
+    "count": 4,
+    "id": "wild_reaches:ginkgo_stairs"
+  },
+  "type": "minecraft:crafting_shaped"
+}

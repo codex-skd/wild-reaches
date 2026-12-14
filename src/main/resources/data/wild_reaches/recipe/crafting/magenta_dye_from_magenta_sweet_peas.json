@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "config": "wild_reaches:sweet_peas",
+      "type": "wild_reaches:config"
+    }
+  ],
+  "group": "magenta_dye",
+  "ingredients": [
+    {
+      "item": "wild_reaches:magenta_sweet_peas"
+    }
+  ],
+  "result": {
+    "id": "minecraft:magenta_dye"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,38 @@
+{
+  "criteria": {
+    "has_magenta_saxifrage": {
+      "conditions": {
+        "items": [
+          {
+            "items": "wild_reaches:magenta_saxifrage"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "wild_reaches:crafting/magenta_dye_from_magenta_saxifrage"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "neoforge:conditions": [
+    {
+      "config": "wild_reaches:alpine_flowers",
+      "type": "wild_reaches:config"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "requirements": [
+    [
+      "has_magenta_saxifrage",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "wild_reaches:crafting/magenta_dye_from_magenta_saxifrage"
+    ]
+  }
+}
