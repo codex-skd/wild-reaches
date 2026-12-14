@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "minecraft:desert"
+  ],
+  "features": "wild_reaches:cactus_flowers",
+  "step": "vegetal_decoration",
+  "forge:condition": {
+    "config": "wild_reaches:cactus_flowers",
+    "type": "wild_reaches:config"
+  }
+}

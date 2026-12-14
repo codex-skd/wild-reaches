@@ -1,0 +1,32 @@
+{
+  "key": {
+    "R": "minecraft:sugar_cane"
+  },
+  "pattern": [
+    "R R",
+    "RRR"
+  ],
+  "result": {
+    "count": 1,
+    "id": "wild_reaches:basket"
+  },
+  "type": "minecraft:crafting_shaped",
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:and",
+      "values": [
+        {
+          "condition": "fabric:not",
+          "value": {
+            "condition": "wild_reaches:config",
+            "config": "wild_reaches:swamp_reeds"
+          }
+        },
+        {
+          "condition": "wild_reaches:config",
+          "config": "wild_reaches:basket"
+        }
+      ]
+    }
+  ]
+}

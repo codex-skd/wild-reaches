@@ -1,0 +1,16 @@
+{
+  "group": "yellow_dye",
+  "ingredients": [
+    "wild_reaches:snapdragon"
+  ],
+  "result": {
+    "id": "minecraft:yellow_dye"
+  },
+  "type": "minecraft:crafting_shapeless",
+  "fabric:load_conditions": [
+    {
+      "condition": "wild_reaches:config",
+      "config": "wild_reaches:savanna_flowers"
+    }
+  ]
+}

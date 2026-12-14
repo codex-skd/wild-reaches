@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "#wild_reaches:alpine_flowers_plantable_on",
+    "#c:cobblestones",
+    "#c:stones"
+  ]
+}

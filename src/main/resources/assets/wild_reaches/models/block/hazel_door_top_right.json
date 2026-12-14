@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/door_top_right",
+  "render_type": "wild_reaches:hazel_door",
+  "textures": {
+    "bottom": "wild_reaches:block/hazel_door_bottom",
+    "top": "wild_reaches:block/hazel_door_top"
+  }
+}

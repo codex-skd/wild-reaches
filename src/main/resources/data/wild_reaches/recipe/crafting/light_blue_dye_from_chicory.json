@@ -1,0 +1,16 @@
+{
+  "group": "light_blue_dye",
+  "ingredients": [
+    "wild_reaches:chicory"
+  ],
+  "result": {
+    "id": "minecraft:light_blue_dye"
+  },
+  "type": "minecraft:crafting_shapeless",
+  "fabric:load_conditions": [
+    {
+      "condition": "wild_reaches:config",
+      "config": "wild_reaches:field_flowers"
+    }
+  ]
+}

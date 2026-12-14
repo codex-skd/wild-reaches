@@ -1,0 +1,11 @@
+{
+  "model": {
+    "model": "wild_reaches:item/larch_leaves",
+    "tints": [
+      {
+        "type": "wild_reaches:foliage"
+      }
+    ],
+    "type": "minecraft:model"
+  }
+}

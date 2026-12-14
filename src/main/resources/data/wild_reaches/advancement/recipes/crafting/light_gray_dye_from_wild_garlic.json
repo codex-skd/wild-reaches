@@ -1,0 +1,38 @@
+{
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "wild_reaches:crafting/light_gray_dye_from_wild_garlic"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_wild_garlic": {
+      "conditions": {
+        "items": [
+          {
+            "items": "wild_reaches:wild_garlic"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "parent": "minecraft:recipes/root",
+  "requirements": [
+    [
+      "has_wild_garlic",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "wild_reaches:crafting/light_gray_dye_from_wild_garlic"
+    ]
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "wild_reaches:config",
+      "config": "wild_reaches:forest_flowers"
+    }
+  ]
+}

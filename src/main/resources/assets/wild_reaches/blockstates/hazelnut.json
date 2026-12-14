@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "wild_reaches:block/hazelnut_stage0"
+    },
+    "age=1": {
+      "model": "wild_reaches:block/hazelnut_stage0"
+    },
+    "age=2": {
+      "model": "wild_reaches:block/hazelnut_stage0"
+    },
+    "age=3": {
+      "model": "wild_reaches:block/hazelnut_stage0"
+    },
+    "age=4": {
+      "model": "wild_reaches:block/hazelnut_stage0"
+    },
+    "age=5": {
+      "model": "wild_reaches:block/hazelnut_stage0"
+    },
+    "age=6": {
+      "model": "wild_reaches:block/hazelnut_stage0"
+    },
+    "age=7": {
+      "model": "wild_reaches:block/hazelnut_stage1"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "feature": "wild_reaches:edelweiss",
+  "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 8
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "WORLD_SURFACE_WG"
+    },
+    {
+      "type": "wild_reaches:height_biome_filter",
+      "min_height": 96,
+      "max_height": 256
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

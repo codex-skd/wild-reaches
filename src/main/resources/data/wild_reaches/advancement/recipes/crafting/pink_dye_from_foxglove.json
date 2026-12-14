@@ -1,0 +1,38 @@
+{
+  "criteria": {
+    "has_foxglove": {
+      "conditions": {
+        "items": [
+          {
+            "items": "wild_reaches:foxglove"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "wild_reaches:crafting/pink_dye_from_foxglove"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "parent": "minecraft:recipes/root",
+  "requirements": [
+    [
+      "has_foxglove",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "wild_reaches:crafting/pink_dye_from_foxglove"
+    ]
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "wild_reaches:config",
+      "config": "wild_reaches:forest_flowers"
+    }
+  ]
+}

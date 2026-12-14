@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "wild_reaches:apple_slab",
+    "wild_reaches:hazel_slab",
+    "wild_reaches:larch_slab",
+    "wild_reaches:ginkgo_slab"
+  ]
+}

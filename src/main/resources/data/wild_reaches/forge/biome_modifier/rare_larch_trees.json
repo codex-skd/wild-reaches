@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#wild_reaches:larch_rare_biomes",
+  "features": "wild_reaches:rare_larch_trees",
+  "step": "vegetal_decoration",
+  "forge:condition": {
+    "type": "wild_reaches:config",
+    "config": "wild_reaches:larch"
+  }
+}
