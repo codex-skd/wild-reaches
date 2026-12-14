@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=top": {
+      "model": "wild_reaches:block/ginkgo_slab_top"
+    },
+    "type=bottom": {
+      "model": "wild_reaches:block/ginkgo_slab"
+    },
+    "type=double": {
+      "model": "wild_reaches:block/ginkgo_planks"
+    }
+  }
+}

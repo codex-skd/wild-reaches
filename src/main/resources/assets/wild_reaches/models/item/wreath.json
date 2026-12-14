@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "wild_reaches:item/wreath",
+    "layer1": "wild_reaches:item/wreath_overlay"
+  }
+}

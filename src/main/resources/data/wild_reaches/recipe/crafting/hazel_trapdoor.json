@@ -1,0 +1,18 @@
+{
+  "forge:condition": {
+    "config": "wild_reaches:hazel",
+    "type": "wild_reaches:config"
+  },
+  "key": {
+    "P": "wild_reaches:hazel_planks"
+  },
+  "pattern": [
+    "PPP",
+    "PPP"
+  ],
+  "result": {
+    "count": 3,
+    "id": "wild_reaches:hazel_trapdoor"
+  },
+  "type": "minecraft:crafting_shaped"
+}

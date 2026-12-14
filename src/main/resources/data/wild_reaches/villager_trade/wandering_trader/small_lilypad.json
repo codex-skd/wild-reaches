@@ -1,0 +1,13 @@
+{
+  "gives": {
+    "count": 3.0,
+    "id": "wild_reaches:small_lilypad"
+  },
+  "max_uses": 5.0,
+  "reputation_discount": 0.15,
+  "wants": {
+    "count": 1.0,
+    "id": "minecraft:emerald"
+  },
+  "xp": 1.0
+}

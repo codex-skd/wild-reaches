@@ -1,0 +1,14 @@
+{
+  "forge:condition": {
+    "config": "wild_reaches:alpine_flowers",
+    "type": "wild_reaches:config"
+  },
+  "group": "blue_dye",
+  "ingredients": [
+    "wild_reaches:gentian"
+  ],
+  "result": {
+    "id": "minecraft:blue_dye"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

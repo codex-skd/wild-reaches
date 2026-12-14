@@ -1,0 +1,14 @@
+{
+  "forge:condition": {
+    "config": "wild_reaches:ginkgo",
+    "type": "wild_reaches:config"
+  },
+  "ingredients": [
+    "#wild_reaches:ginkgo_logs"
+  ],
+  "result": {
+    "count": 4,
+    "id": "wild_reaches:ginkgo_planks"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

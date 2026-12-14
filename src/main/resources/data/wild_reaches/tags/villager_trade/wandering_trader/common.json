@@ -1,0 +1,148 @@
+{
+  "values": [
+    {
+      "id": "wild_reaches:wandering_trader/dandelion_puff",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/chicory",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/yarrow",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/daffodil",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/wild_garlic",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/foxglove",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/yellow_primrose",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/pink_primrose",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/purple_primrose",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/forget_me_not",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/globeflower",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/water_flag",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/alpine_pink",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/gentian",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/edelweiss",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/yellow_saxifrage",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/marigold",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/snapdragon",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/blue_iris",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/purple_iris",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/black_iris",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/heather",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/white_dryad",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/fireweed",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/white_rhododendron",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/apple_sapling",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/hazel_sapling",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/larch_sapling",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/ginkgo_sapling",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/small_lilypad",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/pink_lotus",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/white_lotus",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/yellow_lotus",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/caribou_moss",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/swamp_reeds",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/emeralds_for_peat",
+      "required": true
+    }
+  ]
+}

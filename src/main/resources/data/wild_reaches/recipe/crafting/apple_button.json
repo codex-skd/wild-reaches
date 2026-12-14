@@ -1,0 +1,13 @@
+{
+  "forge:condition": {
+    "config": "wild_reaches:apple",
+    "type": "wild_reaches:config"
+  },
+  "ingredients": [
+    "wild_reaches:apple_planks"
+  ],
+  "result": {
+    "id": "wild_reaches:apple_button"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

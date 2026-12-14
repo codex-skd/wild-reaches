@@ -1,0 +1,19 @@
+{
+  "forge:condition": {
+    "config": "wild_reaches:larch",
+    "type": "wild_reaches:config"
+  },
+  "key": {
+    "#": "minecraft:stick",
+    "P": "wild_reaches:larch_planks"
+  },
+  "pattern": [
+    "P#P",
+    "P#P"
+  ],
+  "result": {
+    "count": 3,
+    "id": "wild_reaches:larch_fence"
+  },
+  "type": "minecraft:crafting_shaped"
+}

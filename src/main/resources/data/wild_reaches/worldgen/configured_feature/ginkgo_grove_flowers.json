@@ -1,0 +1,28 @@
+{
+  "config": {
+    "to_place": {
+      "entries": [
+        {
+          "data": {
+            "Name": "minecraft:rose_bush"
+          },
+          "weight": 3
+        },
+        {
+          "data": {
+            "Name": "minecraft:lilac"
+          },
+          "weight": 2
+        },
+        {
+          "data": {
+            "Name": "minecraft:peony"
+          },
+          "weight": 2
+        }
+      ],
+      "type": "minecraft:weighted_state_provider"
+    }
+  },
+  "type": "minecraft:simple_block"
+}

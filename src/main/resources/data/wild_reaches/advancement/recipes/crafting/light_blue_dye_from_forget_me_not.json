@@ -1,0 +1,36 @@
+{
+  "criteria": {
+    "has_forget_me_not": {
+      "conditions": {
+        "items": [
+          {
+            "items": "wild_reaches:forget_me_not"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "wild_reaches:crafting/light_blue_dye_from_forget_me_not"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "forge:condition": {
+    "config": "wild_reaches:swamp_flowers",
+    "type": "wild_reaches:config"
+  },
+  "parent": "minecraft:recipes/root",
+  "requirements": [
+    [
+      "has_forget_me_not",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "wild_reaches:crafting/light_blue_dye_from_forget_me_not"
+    ]
+  }
+}

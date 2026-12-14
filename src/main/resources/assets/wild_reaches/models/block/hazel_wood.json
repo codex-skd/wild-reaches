@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "wild_reaches:block/hazel_log",
+    "end": "wild_reaches:block/hazel_log"
+  }
+}
