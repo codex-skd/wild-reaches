@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_forest",
+  "features": "wild_reaches:forest_flowers",
+  "step": "vegetal_decoration",
+  "neoforge:conditions": [
+    {
+      "config": "wild_reaches:forest_flowers",
+      "type": "wild_reaches:config"
+    }
+  ]
+}

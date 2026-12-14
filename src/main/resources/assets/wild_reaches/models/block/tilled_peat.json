@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_farmland",
+  "textures": {
+    "dirt": "wild_reaches:block/peat",
+    "top": "wild_reaches:block/tilled_peat"
+  }
+}

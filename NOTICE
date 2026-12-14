@@ -1,0 +1,28 @@
+Wild Reaches
+============
+
+Wild Reaches is a port of Terra Incognita (Minecraft 1.18.2, Forge) by Azmalent to
+Minecraft 1.21.1 (Forge, then NeoForge).
+The code and assets have been modified (renamed, ported to the 1.21.1 APIs).
+Licensed under the GNU General Public License v3.0 (see LICENSE). Any distributed
+version of this port, modified or not, must remain under GPL-3.0 and make its
+corresponding source available.
+
+Copyright (c) 2026 Stalking Dragons (port)
+Copyright (c) Azmalent (Terra Incognita and Cuneiform)
+
+Lineage
+-------
+- Terra Incognita by Azmalent, GPL-3.0.
+  Original project: https://github.com/Azmalent/terra-incognita (CurseForge project 435386).
+  This port started from Terra Incognita 1.18.2 version 2.1-BETA (branch `master`,
+  see docs/UPSTREAM.md).
+- Parts of Cuneiform by Azmalent, GPL-3.0, are incorporated into this port.
+  Original project: https://github.com/Azmalent/cuneiform (CurseForge project 419176).
+- Sound `blow.ogg` (inherited from Terra Incognita): "light slow swoosh" by
+  Mikes-MultiMedia (credited upstream as DrMaysta), CC0 1.0 (public domain),
+  https://freesound.org/people/Mikes-MultiMedia/sounds/349698/
+- Textures and models come from Terra Incognita (GPL-3.0). The fern and butterfly
+  banner/shield pattern textures were made for this port and are also GPL-3.0.
+
+Wild Reaches is unofficial and is not affiliated with or endorsed by the author above.

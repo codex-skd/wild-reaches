@@ -1,0 +1,14 @@
+{
+  "type": "forge:remove_features",
+  "biomes": [
+    "minecraft:meadow"
+  ],
+  "features": "minecraft:flower_meadow",
+  "steps": [
+    "vegetal_decoration"
+  ],
+  "forge:condition": {
+    "type": "wild_reaches:config",
+    "config": "wild_reaches:field_flowers"
+  }
+}

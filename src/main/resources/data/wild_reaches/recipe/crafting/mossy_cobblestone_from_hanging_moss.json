@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "config": "wild_reaches:hanging_moss",
+      "type": "wild_reaches:config"
+    }
+  ],
+  "ingredients": [
+    "minecraft:cobblestone",
+    "wild_reaches:hanging_moss"
+  ],
+  "result": {
+    "id": "minecraft:mossy_cobblestone"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

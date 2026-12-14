@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_orientable_trapdoor_open",
+  "render_type": "wild_reaches:apple_trapdoor",
+  "textures": {
+    "texture": "wild_reaches:block/apple_trapdoor"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "side": "wild_reaches:block/larch_planks",
+    "bottom": "wild_reaches:block/larch_planks",
+    "top": "wild_reaches:block/larch_planks"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "config": {
+    "to_place": {
+      "noise": {
+        "amplitudes": [
+          1.0
+        ],
+        "firstOctave": 0
+      },
+      "scale": 0.020833334,
+      "seed": 2345,
+      "states": [
+        {
+          "Name": "minecraft:dandelion"
+        },
+        {
+          "Name": "wild_reaches:dandelion_puff"
+        },
+        {
+          "Name": "minecraft:poppy"
+        },
+        {
+          "Name": "minecraft:allium"
+        },
+        {
+          "Name": "minecraft:azure_bluet"
+        },
+        {
+          "Name": "minecraft:red_tulip"
+        },
+        {
+          "Name": "minecraft:orange_tulip"
+        },
+        {
+          "Name": "minecraft:white_tulip"
+        },
+        {
+          "Name": "minecraft:pink_tulip"
+        },
+        {
+          "Name": "minecraft:oxeye_daisy"
+        },
+        {
+          "Name": "minecraft:cornflower"
+        },
+        {
+          "Name": "minecraft:lily_of_the_valley"
+        },
+        {
+          "Name": "wild_reaches:chicory"
+        },
+        {
+          "Name": "wild_reaches:yarrow"
+        },
+        {
+          "Name": "wild_reaches:daffodil"
+        }
+      ],
+      "type": "minecraft:noise_provider"
+    }
+  },
+  "type": "minecraft:simple_block"
+}

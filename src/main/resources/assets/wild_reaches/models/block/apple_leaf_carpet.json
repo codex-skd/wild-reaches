@@ -1,0 +1,6 @@
+{
+  "parent": "wild_reaches:block/leaf_carpet",
+  "textures": {
+    "all": "wild_reaches:block/apple_leaves"
+  }
+}
