@@ -1,0 +1,19 @@
+{
+  "ingredients": [
+    "wild_reaches:hazelnut",
+    "wild_reaches:hazelnut",
+    "wild_reaches:hazelnut",
+    "minecraft:honey_bottle"
+  ],
+  "result": {
+    "count": 3,
+    "id": "wild_reaches:candied_hazelnut"
+  },
+  "type": "minecraft:crafting_shapeless",
+  "fabric:load_conditions": [
+    {
+      "condition": "wild_reaches:config",
+      "config": "wild_reaches:hazel"
+    }
+  ]
+}

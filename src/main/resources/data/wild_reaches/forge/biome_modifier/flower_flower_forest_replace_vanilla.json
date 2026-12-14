@@ -1,0 +1,14 @@
+{
+  "type": "forge:remove_features",
+  "biomes": [
+    "minecraft:flower_forest"
+  ],
+  "features": "minecraft:flower_flower_forest",
+  "steps": [
+    "vegetal_decoration"
+  ],
+  "forge:condition": {
+    "type": "wild_reaches:config",
+    "config": "wild_reaches:field_flowers"
+  }
+}

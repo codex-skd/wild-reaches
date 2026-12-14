@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "wild_reaches:block/caribou_moss_wall"
+    },
+    "facing=south": {
+      "model": "wild_reaches:block/caribou_moss_wall",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "wild_reaches:block/caribou_moss_wall",
+      "y": 270
+    },
+    "facing=east": {
+      "model": "wild_reaches:block/caribou_moss_wall",
+      "y": 90
+    }
+  }
+}

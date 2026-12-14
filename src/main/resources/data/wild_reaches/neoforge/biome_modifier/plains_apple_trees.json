@@ -1,0 +1,17 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:plains",
+    "minecraft:sunflower_plains",
+    "minecraft:meadow",
+    "wild_reaches:lush_plains"
+  ],
+  "features": "wild_reaches:plains_apple_trees",
+  "step": "vegetal_decoration",
+  "neoforge:conditions": [
+    {
+      "type": "wild_reaches:config",
+      "config": "wild_reaches:apple"
+    }
+  ]
+}

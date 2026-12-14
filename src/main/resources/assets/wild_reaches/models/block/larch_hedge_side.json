@@ -1,0 +1,6 @@
+{
+  "parent": "wild_reaches:block/hedge_side",
+  "textures": {
+    "leaf": "wild_reaches:block/larch_leaves"
+  }
+}

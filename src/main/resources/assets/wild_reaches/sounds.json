@@ -1,0 +1,36 @@
+{
+    "item.dandelion_puff.blow": {
+        "category": "players",
+        "subtitle": "subtitle.wild_reaches.blow",
+        "sounds":[
+            "wild_reaches:blow"
+        ]
+    },
+
+    "block.caltrops.throw": {
+        "category": "blocks",
+        "subtitle": "subtitle.wild_reaches.caltrops_throw",
+        "sounds":[
+            {
+                "name": "block/chain/break1",
+                "volume": 0.5,
+                "pitch": 1.4
+            },
+            {
+                "name": "block/chain/break2",
+                "volume": 0.5,
+                "pitch": 1.4
+            },
+            {
+                "name": "block/chain/break3",
+                "volume": 0.5,
+                "pitch": 1.4
+            },
+            {
+                "name": "block/chain/break4",
+                "volume": 0.5,
+                "pitch": 1.4
+            }
+        ]
+    }
+}

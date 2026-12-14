@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    "#wild_reaches:apple_logs"
+  ],
+  "result": {
+    "count": 4,
+    "id": "wild_reaches:apple_planks"
+  },
+  "type": "minecraft:crafting_shapeless",
+  "fabric:load_conditions": [
+    {
+      "condition": "wild_reaches:config",
+      "config": "wild_reaches:apple"
+    }
+  ]
+}

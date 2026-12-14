@@ -1,0 +1,38 @@
+{
+  "criteria": {
+    "has_apple_planks": {
+      "conditions": {
+        "items": [
+          {
+            "items": "wild_reaches:apple_planks"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "wild_reaches:crafting/apple_door"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "parent": "minecraft:recipes/root",
+  "requirements": [
+    [
+      "has_apple_planks",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "wild_reaches:crafting/apple_door"
+    ]
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "wild_reaches:config",
+      "config": "wild_reaches:apple"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/ladder",
+  "textures": {
+    "particle": "wild_reaches:block/larch_ladder",
+    "texture": "wild_reaches:block/larch_ladder"
+  }
+}

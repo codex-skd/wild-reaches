@@ -1,0 +1,12 @@
+{
+  "type": "wild_reaches:add_loot_chance",
+  "conditions": [],
+  "loot_table": "minecraft:chests/desert_pyramid",
+  "item": {
+    "id": "wild_reaches:taffy",
+    "count": 1
+  },
+  "chance": 0.25,
+  "count_min": 1,
+  "count_max": 4
+}

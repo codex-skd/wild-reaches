@@ -1,0 +1,19 @@
+{
+  "key": {
+    "R": "wild_reaches:swamp_reeds"
+  },
+  "pattern": [
+    "RRR"
+  ],
+  "result": {
+    "count": 3,
+    "id": "wild_reaches:wicker_mat"
+  },
+  "type": "minecraft:crafting_shaped",
+  "fabric:load_conditions": [
+    {
+      "condition": "wild_reaches:config",
+      "config": "wild_reaches:swamp_reeds"
+    }
+  ]
+}

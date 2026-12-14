@@ -1,0 +1,16 @@
+{
+  "group": "black_dye",
+  "ingredients": [
+    "wild_reaches:black_iris"
+  ],
+  "result": {
+    "id": "minecraft:black_dye"
+  },
+  "type": "minecraft:crafting_shapeless",
+  "fabric:load_conditions": [
+    {
+      "condition": "wild_reaches:config",
+      "config": "wild_reaches:savanna_flowers"
+    }
+  ]
+}

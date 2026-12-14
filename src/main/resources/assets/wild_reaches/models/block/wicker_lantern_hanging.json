@@ -1,0 +1,418 @@
+{
+  "credit": "Made with Blockbench",
+  "elements": [
+    {
+      "faces": {
+        "east": {
+          "texture": "#lantern",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "west": {
+          "texture": "#lantern",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        }
+      },
+      "from": [
+        4,
+        2,
+        4
+      ],
+      "name": "west_face",
+      "rotation": {
+        "angle": 0,
+        "axis": "z",
+        "origin": [
+          7,
+          8,
+          7
+        ]
+      },
+      "to": [
+        4,
+        10,
+        12
+      ]
+    },
+    {
+      "faces": {
+        "east": {
+          "texture": "#lantern",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "west": {
+          "texture": "#lantern",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        }
+      },
+      "from": [
+        12,
+        2,
+        4
+      ],
+      "name": "east_face",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          15,
+          8,
+          7
+        ]
+      },
+      "to": [
+        12,
+        10,
+        12
+      ]
+    },
+    {
+      "faces": {
+        "north": {
+          "texture": "#lantern",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "south": {
+          "texture": "#lantern",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        }
+      },
+      "from": [
+        4,
+        2,
+        12
+      ],
+      "name": "south_face",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          7,
+          8,
+          9
+        ]
+      },
+      "to": [
+        12,
+        10,
+        12
+      ]
+    },
+    {
+      "faces": {
+        "north": {
+          "texture": "#lantern",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "south": {
+          "texture": "#lantern",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        }
+      },
+      "from": [
+        4,
+        2,
+        4
+      ],
+      "name": "north_face",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          7,
+          8,
+          1
+        ]
+      },
+      "to": [
+        12,
+        10,
+        4
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "rotation": 270,
+          "texture": "#lantern",
+          "uv": [
+            0,
+            8,
+            8,
+            16
+          ]
+        },
+        "up": {
+          "rotation": 270,
+          "texture": "#lantern",
+          "uv": [
+            0,
+            8,
+            8,
+            16
+          ]
+        }
+      },
+      "from": [
+        4,
+        10,
+        4
+      ],
+      "name": "top_face",
+      "rotation": {
+        "angle": 0,
+        "axis": "z",
+        "origin": [
+          4,
+          11,
+          7
+        ]
+      },
+      "to": [
+        12,
+        10,
+        12
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "rotation": 270,
+          "texture": "#lantern",
+          "uv": [
+            0,
+            8,
+            8,
+            16
+          ]
+        },
+        "up": {
+          "rotation": 270,
+          "texture": "#lantern",
+          "uv": [
+            0,
+            8,
+            8,
+            16
+          ]
+        }
+      },
+      "from": [
+        4,
+        2,
+        4
+      ],
+      "name": "bottom_face",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          4,
+          3,
+          7
+        ]
+      },
+      "to": [
+        12,
+        2,
+        12
+      ]
+    },
+    {
+      "faces": {
+        "east": {
+          "texture": "#lantern",
+          "uv": [
+            12,
+            12,
+            16,
+            16
+          ]
+        },
+        "north": {
+          "texture": "#lantern",
+          "uv": [
+            12,
+            12,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#lantern",
+          "uv": [
+            12,
+            12,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#lantern",
+          "uv": [
+            12,
+            12,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#lantern",
+          "uv": [
+            12,
+            12,
+            16,
+            16
+          ]
+        }
+      },
+      "from": [
+        6,
+        2,
+        6
+      ],
+      "name": "light",
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          14,
+          8,
+          14
+        ]
+      },
+      "to": [
+        10,
+        6,
+        10
+      ]
+    },
+    {
+      "faces": {
+        "east": {
+          "texture": "#lantern",
+          "uv": [
+            10,
+            6,
+            15,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#lantern",
+          "uv": [
+            10,
+            6,
+            15,
+            12
+          ]
+        }
+      },
+      "from": [
+        8,
+        10,
+        5.5
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ]
+      },
+      "to": [
+        8,
+        16,
+        10.5
+      ]
+    },
+    {
+      "faces": {
+        "east": {
+          "texture": "#lantern",
+          "uv": [
+            10,
+            6,
+            15,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#lantern",
+          "uv": [
+            10,
+            6,
+            15,
+            12
+          ]
+        }
+      },
+      "from": [
+        8,
+        10,
+        5.5
+      ],
+      "rotation": {
+        "angle": -45,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ]
+      },
+      "to": [
+        8,
+        16,
+        10.5
+      ]
+    }
+  ],
+  "parent": "minecraft:block/block",
+  "render_type": "wild_reaches:wicker_lantern",
+  "textures": {
+    "lantern": "wild_reaches:block/wicker_lantern",
+    "particle": "wild_reaches:block/wicker_lantern"
+  }
+}

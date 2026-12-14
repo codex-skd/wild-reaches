@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=upper": {
+      "model": "wild_reaches:block/fireweed_top"
+    },
+    "half=lower": {
+      "model": "wild_reaches:block/fireweed_bottom"
+    }
+  }
+}

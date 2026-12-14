@@ -1,0 +1,11 @@
+{
+  "model": {
+    "model": "wild_reaches:item/yellow_lotus",
+    "tints": [
+      {
+        "type": "wild_reaches:lilypad"
+      }
+    ],
+    "type": "minecraft:model"
+  }
+}

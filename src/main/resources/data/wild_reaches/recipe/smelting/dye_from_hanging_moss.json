@@ -1,0 +1,15 @@
+{
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredient": "wild_reaches:hanging_moss",
+  "result": {
+    "id": "minecraft:green_dye"
+  },
+  "type": "minecraft:smelting",
+  "fabric:load_conditions": [
+    {
+      "condition": "wild_reaches:config",
+      "config": "wild_reaches:hanging_moss"
+    }
+  ]
+}

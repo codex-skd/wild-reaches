@@ -1,0 +1,70 @@
+{
+  "config": {
+    "to_place": {
+      "entries": [
+        {
+          "data": {
+            "Name": "minecraft:lily_pad"
+          },
+          "weight": 4
+        },
+        {
+          "data": {
+            "Name": "wild_reaches:pink_lotus"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "wild_reaches:white_lotus"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "wild_reaches:yellow_lotus"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "wild_reaches:small_lilypad",
+            "Properties": {
+              "lily_pads": "1"
+            }
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "wild_reaches:small_lilypad",
+            "Properties": {
+              "lily_pads": "2"
+            }
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "wild_reaches:small_lilypad",
+            "Properties": {
+              "lily_pads": "3"
+            }
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "wild_reaches:small_lilypad",
+            "Properties": {
+              "lily_pads": "4"
+            }
+          },
+          "weight": 1
+        }
+      ],
+      "type": "minecraft:weighted_state_provider"
+    }
+  },
+  "type": "minecraft:simple_block"
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "wild_reaches:item/sour_berry_jam"
+  }
+}
