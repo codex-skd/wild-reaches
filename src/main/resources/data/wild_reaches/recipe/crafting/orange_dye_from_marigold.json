@@ -1,0 +1,18 @@
+{
+  "group": "orange_dye",
+  "ingredients": [
+    {
+      "item": "wild_reaches:marigold"
+    }
+  ],
+  "result": {
+    "id": "minecraft:orange_dye"
+  },
+  "type": "minecraft:crafting_shapeless",
+  "fabric:load_conditions": [
+    {
+      "condition": "wild_reaches:config",
+      "config": "wild_reaches:savanna_flowers"
+    }
+  ]
+}

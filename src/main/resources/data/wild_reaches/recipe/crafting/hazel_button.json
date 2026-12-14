@@ -1,0 +1,17 @@
+{
+  "ingredients": [
+    {
+      "item": "wild_reaches:hazel_planks"
+    }
+  ],
+  "result": {
+    "id": "wild_reaches:hazel_button"
+  },
+  "type": "minecraft:crafting_shapeless",
+  "fabric:load_conditions": [
+    {
+      "condition": "wild_reaches:config",
+      "config": "wild_reaches:hazel"
+    }
+  ]
+}

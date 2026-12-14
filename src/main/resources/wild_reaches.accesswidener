@@ -1,0 +1,12 @@
+accessWidener	v2	named
+
+# Vanilla keeps these registration helpers private; they are needed to create custom
+# wood sets without a mixin (Forge patched them public).
+accessible	method	net/minecraft/world/level/block/state/properties/BlockSetType	register	(Lnet/minecraft/world/level/block/state/properties/BlockSetType;)Lnet/minecraft/world/level/block/state/properties/BlockSetType;
+accessible	method	net/minecraft/world/level/block/state/properties/WoodType	register	(Lnet/minecraft/world/level/block/state/properties/WoodType;)Lnet/minecraft/world/level/block/state/properties/WoodType;
+accessible	method	net/minecraft/core/particles/SimpleParticleType	<init>	(Z)V
+# TerraBlender region reuses the vanilla overworld biome parameter table.
+accessible	method	net/minecraft/world/level/biome/OverworldBiomeBuilder	addBiomes	(Ljava/util/function/Consumer;)V
+
+# Sheep eating flowering grass needs to add a goal outside Mob subclasses.
+accessible	field	net/minecraft/world/entity/Mob	goalSelector	Lnet/minecraft/world/entity/ai/goal/GoalSelector;

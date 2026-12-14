@@ -1,0 +1,23 @@
+{
+  "key": {
+    "P": {
+      "item": "wild_reaches:hazel_planks"
+    }
+  },
+  "pattern": [
+    "PP",
+    "PP",
+    "PP"
+  ],
+  "result": {
+    "count": 3,
+    "id": "wild_reaches:hazel_door"
+  },
+  "type": "minecraft:crafting_shaped",
+  "fabric:load_conditions": [
+    {
+      "condition": "wild_reaches:config",
+      "config": "wild_reaches:hazel"
+    }
+  ]
+}

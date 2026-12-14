@@ -1,0 +1,25 @@
+{
+  "key": {
+    "#": {
+      "item": "minecraft:stick"
+    },
+    "P": {
+      "item": "wild_reaches:apple_planks"
+    }
+  },
+  "pattern": [
+    "P#P",
+    "P#P"
+  ],
+  "result": {
+    "count": 3,
+    "id": "wild_reaches:apple_fence"
+  },
+  "type": "minecraft:crafting_shaped",
+  "fabric:load_conditions": [
+    {
+      "condition": "wild_reaches:config",
+      "config": "wild_reaches:apple"
+    }
+  ]
+}

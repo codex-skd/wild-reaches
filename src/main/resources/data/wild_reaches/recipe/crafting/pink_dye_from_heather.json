@@ -1,0 +1,18 @@
+{
+  "group": "pink_dye",
+  "ingredients": [
+    {
+      "item": "wild_reaches:heather"
+    }
+  ],
+  "result": {
+    "id": "minecraft:pink_dye"
+  },
+  "type": "minecraft:crafting_shapeless",
+  "fabric:load_conditions": [
+    {
+      "condition": "wild_reaches:config",
+      "config": "wild_reaches:arctic_flowers"
+    }
+  ]
+}

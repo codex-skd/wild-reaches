@@ -1,0 +1,22 @@
+// Ported from Terra Incognita by Azmalent (GPL-3.0), https://github.com/Azmalent/terra-incognita
+package com.skd.wildreaches.common.event;
+
+import com.skd.wildreaches.common.entity.ai.FloweringGrassEatGoal;
+import net.fabricmc.fabric.api.event.lifecycle.v1.ServerEntityEvents;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.animal.Sheep;
+
+public final class FloweringGrassEatHandler {
+    private FloweringGrassEatHandler() {
+    }
+
+    public static void init() {
+        ServerEntityEvents.ENTITY_LOAD.register(FloweringGrassEatHandler::onEntityJoin);
+    }
+
+    private static void onEntityJoin(Entity entity, net.minecraft.server.level.ServerLevel world) {
+        if (entity instanceof Sheep sheep) {
+            sheep.goalSelector.addGoal(5, new FloweringGrassEatGoal(sheep));
+        }
+    }
+}

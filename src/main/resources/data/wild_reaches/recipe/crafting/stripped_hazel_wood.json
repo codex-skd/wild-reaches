@@ -1,0 +1,22 @@
+{
+  "key": {
+    "L": {
+      "item": "wild_reaches:stripped_hazel_log"
+    }
+  },
+  "pattern": [
+    "LL",
+    "LL"
+  ],
+  "result": {
+    "count": 3,
+    "id": "wild_reaches:stripped_hazel_wood"
+  },
+  "type": "minecraft:crafting_shaped",
+  "fabric:load_conditions": [
+    {
+      "condition": "wild_reaches:config",
+      "config": "wild_reaches:hazel"
+    }
+  ]
+}

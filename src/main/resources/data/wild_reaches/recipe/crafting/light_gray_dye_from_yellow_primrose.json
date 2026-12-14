@@ -1,0 +1,18 @@
+{
+  "group": "light_gray_dye",
+  "ingredients": [
+    {
+      "item": "wild_reaches:yellow_primrose"
+    }
+  ],
+  "result": {
+    "id": "minecraft:light_gray_dye"
+  },
+  "type": "minecraft:crafting_shapeless",
+  "fabric:load_conditions": [
+    {
+      "condition": "wild_reaches:config",
+      "config": "wild_reaches:forest_flowers"
+    }
+  ]
+}

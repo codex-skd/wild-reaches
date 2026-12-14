@@ -1,0 +1,20 @@
+{
+  "ingredients": [
+    {
+      "item": "minecraft:cobblestone"
+    },
+    {
+      "item": "wild_reaches:hanging_moss"
+    }
+  ],
+  "result": {
+    "id": "minecraft:mossy_cobblestone"
+  },
+  "type": "minecraft:crafting_shapeless",
+  "fabric:load_conditions": [
+    {
+      "condition": "wild_reaches:config",
+      "config": "wild_reaches:hanging_moss"
+    }
+  ]
+}

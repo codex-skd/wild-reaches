@@ -1,0 +1,20 @@
+{
+  "key": {
+    "P": {
+      "item": "wild_reaches:hazel_planks"
+    }
+  },
+  "pattern": [
+    "PP"
+  ],
+  "result": {
+    "id": "wild_reaches:hazel_pressure_plate"
+  },
+  "type": "minecraft:crafting_shaped",
+  "fabric:load_conditions": [
+    {
+      "condition": "wild_reaches:config",
+      "config": "wild_reaches:hazel"
+    }
+  ]
+}

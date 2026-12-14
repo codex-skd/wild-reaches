@@ -1,0 +1,63 @@
+{
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "functions": [
+            {
+              "add": false,
+              "conditions": [
+                {
+                  "block": "wild_reaches:small_lilypad",
+                  "condition": "minecraft:block_state_property",
+                  "properties": {
+                    "lily_pads": "2"
+                  }
+                }
+              ],
+              "count": 2.0,
+              "function": "minecraft:set_count"
+            },
+            {
+              "add": false,
+              "conditions": [
+                {
+                  "block": "wild_reaches:small_lilypad",
+                  "condition": "minecraft:block_state_property",
+                  "properties": {
+                    "lily_pads": "3"
+                  }
+                }
+              ],
+              "count": 3.0,
+              "function": "minecraft:set_count"
+            },
+            {
+              "add": false,
+              "conditions": [
+                {
+                  "block": "wild_reaches:small_lilypad",
+                  "condition": "minecraft:block_state_property",
+                  "properties": {
+                    "lily_pads": "4"
+                  }
+                }
+              ],
+              "count": 4.0,
+              "function": "minecraft:set_count"
+            },
+            {
+              "function": "minecraft:explosion_decay"
+            }
+          ],
+          "name": "wild_reaches:small_lilypad",
+          "type": "minecraft:item"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "wild_reaches:blocks/small_lilypad",
+  "type": "minecraft:block"
+}

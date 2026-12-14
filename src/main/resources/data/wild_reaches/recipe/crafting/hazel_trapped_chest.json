@@ -1,0 +1,42 @@
+{
+  "ingredients": [
+    {
+      "item": "wild_reaches:hazel_chest"
+    },
+    {
+      "item": "minecraft:tripwire_hook"
+    }
+  ],
+  "result": {
+    "id": "wild_reaches:hazel_trapped_chest"
+  },
+  "type": "minecraft:crafting_shapeless",
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:and",
+      "values": [
+        {
+          "condition": "wild_reaches:config",
+          "config": "wild_reaches:hazel"
+        },
+        {
+          "condition": "fabric:or",
+          "values": [
+            {
+              "condition": "fabric:all_mods_loaded",
+              "values": [
+                "quark"
+              ]
+            },
+            {
+              "condition": "fabric:all_mods_loaded",
+              "values": [
+                "woodworks"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

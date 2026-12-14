@@ -1,0 +1,7 @@
+{
+  "parent": "wild_reaches:block/blossoming_leaves",
+  "textures": {
+    "leaves": "wild_reaches:block/apple_leaves",
+    "blossoms": "wild_reaches:block/apple_flowers"
+  }
+}

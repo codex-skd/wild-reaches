@@ -1,0 +1,13 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "minecraft:swamp",
+    "minecraft:mangrove_swamp"
+  ],
+  "features": "wild_reaches:mossy_gravel_disk",
+  "step": "underground_ores",
+  "forge:condition": {
+    "type": "wild_reaches:config",
+    "config": "wild_reaches:mossy_gravel"
+  }
+}

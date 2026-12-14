@@ -1,0 +1,8 @@
+{
+  "render_type": "minecraft:cutout",
+  "parent": "block/lily_pad",
+  "textures": {
+    "particle": "wild_reaches:block/small_lilypad_2",
+    "texture": "wild_reaches:block/small_lilypad_2"
+  }
+}

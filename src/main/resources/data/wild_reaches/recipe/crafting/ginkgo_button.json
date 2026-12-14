@@ -1,0 +1,17 @@
+{
+  "ingredients": [
+    {
+      "item": "wild_reaches:ginkgo_planks"
+    }
+  ],
+  "result": {
+    "id": "wild_reaches:ginkgo_button"
+  },
+  "type": "minecraft:crafting_shapeless",
+  "fabric:load_conditions": [
+    {
+      "condition": "wild_reaches:config",
+      "config": "wild_reaches:ginkgo"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "wild_reaches:apple_chest",
+    "wild_reaches:hazel_chest",
+    "wild_reaches:larch_chest",
+    "wild_reaches:ginkgo_chest"
+  ]
+}

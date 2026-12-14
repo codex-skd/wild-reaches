@@ -1,0 +1,106 @@
+plugins {
+    id 'net.fabricmc.fabric-loom-remap' version "${loom_version}"
+    id 'maven-publish'
+}
+
+version = project.mod_version
+group = project.mod_group_id
+
+base {
+    archivesName = "${archives_base_name}-${minecraft_version}-fabric-${loader_version}"
+}
+
+loom {
+    accessWidenerPath = file("src/main/resources/wild_reaches.accesswidener")
+
+    mods {
+        "wild_reaches" {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+sourceSets.main.resources {
+    // Exclude Forge/NeoForge only metadata and data from finalized outputs. Nothing is
+    // deleted from the tree (see docs/FABRIC_PORT_TODO.md).
+    exclude 'META-INF/mods.toml'
+    exclude 'META-INF/neoforge.mods.toml'
+    exclude 'META-INF/accesstransformer.cfg'
+    // Forge-only namespace (global loot modifiers are implemented in Java, phase 3).
+    exclude 'data/forge/**'
+    // Forge biome modifiers (phase 2, TerraBlender worldgen).
+    exclude 'data/wild_reaches/forge/**'
+}
+
+repositories {
+    maven {
+        name = 'TerraBlender'
+        url = 'https://maven.minecraftforge.net/'
+    }
+    maven {
+        name = 'JEI'
+        url = 'https://maven.blamejared.com/'
+    }
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings loom.officialMojangMappings()
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+    modImplementation "com.github.glitchfiend:TerraBlender-fabric:${terrablender_version}"
+
+    // JEI is optional at runtime; the plugin lives in integration/jei. The named API artifacts
+    // are used because the published mod jar is built with a newer Loom (1.18.2) than this
+    // project's (1.17) and is rejected by the mod* configurations. It is also intermediary
+    // mapped, so it must not be put on the development runtime classpath directly.
+    compileOnly "mezz.jei:jei-${minecraft_version}-common-api:${jei_version}"
+    compileOnly "mezz.jei:jei-${minecraft_version}-fabric-api:${jei_version}"
+}
+
+processResources {
+    inputs.property "version", project.version
+
+    filesMatching("fabric.mod.json") {
+        expand "version": project.version
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    it.options.release = 21
+    it.options.encoding = 'UTF-8'
+}
+
+java {
+    withSourcesJar()
+
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+    toolchain.languageVersion = JavaLanguageVersion.of(java_version as int)
+}
+
+jar {
+    manifest {
+        attributes([
+                'Specification-Title'     : mod_id,
+                'Specification-Vendor'    : mod_authors,
+                'Specification-Version'   : '1',
+                'Implementation-Title'    : project.name,
+                'Implementation-Version'  : project.jar.archiveVersion,
+                'Implementation-Vendor'   : mod_authors,
+        ])
+    }
+}
+
+publishing {
+    publications {
+        register('mavenJava', MavenPublication) {
+            from components.java
+        }
+    }
+    repositories {
+        maven {
+            url "file://${project.projectDir}/repo"
+        }
+    }
+}

@@ -1,0 +1,7 @@
+{
+  "render_type": "minecraft:cutout",
+  "parent": "block/cross",
+  "textures": {
+    "cross": "wild_reaches:block/swamp_reeds_middle"
+  }
+}

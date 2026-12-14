@@ -1,0 +1,21 @@
+{
+  "key": {
+    "P": {
+      "item": "wild_reaches:larch_planks"
+    }
+  },
+  "pattern": [
+    "P P",
+    "PPP"
+  ],
+  "result": {
+    "id": "wild_reaches:larch_boat"
+  },
+  "type": "minecraft:crafting_shaped",
+  "fabric:load_conditions": [
+    {
+      "condition": "wild_reaches:config",
+      "config": "wild_reaches:larch"
+    }
+  ]
+}
