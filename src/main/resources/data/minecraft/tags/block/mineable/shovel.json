@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "wild_reaches:flowering_grass",
+    "wild_reaches:peat",
+    "wild_reaches:tilled_peat"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "wild_reaches:apple_pressure_plate",
+    "wild_reaches:hazel_pressure_plate",
+    "wild_reaches:larch_pressure_plate",
+    "wild_reaches:ginkgo_pressure_plate"
+  ]
+}

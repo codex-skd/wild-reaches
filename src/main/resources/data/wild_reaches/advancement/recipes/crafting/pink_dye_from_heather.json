@@ -1,0 +1,36 @@
+{
+  "criteria": {
+    "has_heather": {
+      "conditions": {
+        "items": [
+          {
+            "items": "wild_reaches:heather"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "wild_reaches:crafting/pink_dye_from_heather"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "forge:condition": {
+    "config": "wild_reaches:arctic_flowers",
+    "type": "wild_reaches:config"
+  },
+  "parent": "minecraft:recipes/root",
+  "requirements": [
+    [
+      "has_heather",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "wild_reaches:crafting/pink_dye_from_heather"
+    ]
+  }
+}

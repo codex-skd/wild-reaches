@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:weighted",
+    "entries": [
+      {
+        "data": {
+          "id": "wild_reaches:wild_garlic"
+        },
+        "weight": 2
+      },
+      {
+        "data": {
+          "id": "wild_reaches:foxglove"
+        },
+        "weight": 2
+      },
+      {
+        "data": {
+          "id": "wild_reaches:pink_primrose"
+        },
+        "weight": 1
+      },
+      {
+        "data": {
+          "id": "wild_reaches:purple_primrose"
+        },
+        "weight": 1
+      },
+      {
+        "data": {
+          "id": "wild_reaches:yellow_primrose"
+        },
+        "weight": 1
+      }
+    ]
+  }
+}

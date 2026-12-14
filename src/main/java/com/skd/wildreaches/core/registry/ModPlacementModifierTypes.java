@@ -1,0 +1,18 @@
+// Ported from Terra Incognita by Azmalent (GPL-3.0), https://github.com/Azmalent/terra-incognita
+package com.skd.wildreaches.core.registry;
+
+import com.mojang.serialization.MapCodec;
+import com.skd.wildreaches.WildReaches;
+import com.skd.wildreaches.common.world.placement.HeightBiomeFilter;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.world.level.levelgen.placement.PlacementModifier;
+import net.minecraftforge.registries.DeferredRegister;
+import net.minecraftforge.registries.RegistryObject;
+
+public class ModPlacementModifierTypes {
+    public static final DeferredRegister<MapCodec<? extends PlacementModifier>> PLACEMENT_MODIFIER_TYPES =
+            DeferredRegister.create(Registries.PLACEMENT_MODIFIER_TYPE, WildReaches.MOD_ID);
+
+    public static final RegistryObject<MapCodec<HeightBiomeFilter>> HEIGHT_BIOME_FILTER =
+            PLACEMENT_MODIFIER_TYPES.register("height_biome_filter", () -> HeightBiomeFilter.CODEC);
+}

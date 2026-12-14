@@ -1,0 +1,40 @@
+{
+  "values": [
+    {
+      "id": "wild_reaches:wandering_trader/emeralds_for_taffy",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/emeralds_for_flowering_grass",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/emeralds_for_white_sweet_peas",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/emeralds_for_pink_sweet_peas",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/emeralds_for_red_sweet_peas",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/emeralds_for_magenta_sweet_peas",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/emeralds_for_purple_sweet_peas",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/emeralds_for_blue_sweet_peas",
+      "required": true
+    },
+    {
+      "id": "wild_reaches:wandering_trader/emeralds_for_light_blue_sweet_peas",
+      "required": true
+    }
+  ]
+}

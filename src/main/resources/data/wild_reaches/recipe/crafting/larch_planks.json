@@ -1,0 +1,14 @@
+{
+  "forge:condition": {
+    "config": "wild_reaches:larch",
+    "type": "wild_reaches:config"
+  },
+  "ingredients": [
+    "#wild_reaches:larch_logs"
+  ],
+  "result": {
+    "count": 4,
+    "id": "wild_reaches:larch_planks"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

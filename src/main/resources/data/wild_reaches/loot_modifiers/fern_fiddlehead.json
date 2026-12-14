@@ -1,0 +1,18 @@
+{
+  "type": "wild_reaches:fern_fiddlehead",
+  "conditions": [
+    {
+      "type": "minecraft:any_of",
+      "terms": [
+        {
+          "type": "minecraft:match_block",
+          "blocks": "minecraft:fern"
+        },
+        {
+          "type": "minecraft:match_block",
+          "blocks": "minecraft:large_fern"
+        }
+      ]
+    }
+  ]
+}

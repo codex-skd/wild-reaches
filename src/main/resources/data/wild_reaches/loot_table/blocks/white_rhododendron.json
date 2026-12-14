@@ -1,0 +1,26 @@
+{
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "wild_reaches:white_rhododendron",
+            "state": {
+              "half": "lower"
+            }
+          },
+          "name": "wild_reaches:white_rhododendron",
+          "type": "minecraft:item"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "wild_reaches:blocks/white_rhododendron",
+  "type": "minecraft:block"
+}

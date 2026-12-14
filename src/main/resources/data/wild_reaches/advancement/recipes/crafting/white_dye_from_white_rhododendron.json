@@ -1,0 +1,36 @@
+{
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "wild_reaches:crafting/white_dye_from_white_rhododendron"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_white_rhododendron": {
+      "conditions": {
+        "items": [
+          {
+            "items": "wild_reaches:white_rhododendron"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "forge:condition": {
+    "config": "wild_reaches:arctic_flowers",
+    "type": "wild_reaches:config"
+  },
+  "parent": "minecraft:recipes/root",
+  "requirements": [
+    [
+      "has_white_rhododendron",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "wild_reaches:crafting/white_dye_from_white_rhododendron"
+    ]
+  }
+}

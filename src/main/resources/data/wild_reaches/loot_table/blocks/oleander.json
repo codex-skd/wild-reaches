@@ -1,0 +1,26 @@
+{
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "wild_reaches:oleander",
+            "state": {
+              "half": "lower"
+            }
+          },
+          "name": "wild_reaches:oleander",
+          "type": "minecraft:item"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "wild_reaches:blocks/oleander",
+  "type": "minecraft:block"
+}

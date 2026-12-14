@@ -1,0 +1,68 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:weighted",
+    "entries": [
+      {
+        "data": {
+          "id": "minecraft:lily_pad"
+        },
+        "weight": 4
+      },
+      {
+        "data": {
+          "id": "wild_reaches:pink_lotus"
+        },
+        "weight": 1
+      },
+      {
+        "data": {
+          "id": "wild_reaches:white_lotus"
+        },
+        "weight": 1
+      },
+      {
+        "data": {
+          "id": "wild_reaches:yellow_lotus"
+        },
+        "weight": 1
+      },
+      {
+        "data": {
+          "id": "wild_reaches:small_lilypad",
+          "properties": {
+            "lily_pads": "1"
+          }
+        },
+        "weight": 1
+      },
+      {
+        "data": {
+          "id": "wild_reaches:small_lilypad",
+          "properties": {
+            "lily_pads": "2"
+          }
+        },
+        "weight": 1
+      },
+      {
+        "data": {
+          "id": "wild_reaches:small_lilypad",
+          "properties": {
+            "lily_pads": "3"
+          }
+        },
+        "weight": 1
+      },
+      {
+        "data": {
+          "id": "wild_reaches:small_lilypad",
+          "properties": {
+            "lily_pads": "4"
+          }
+        },
+        "weight": 1
+      }
+    ]
+  }
+}

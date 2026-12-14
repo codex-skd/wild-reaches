@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_forest",
+  "features": "wild_reaches:forest_hazel_trees",
+  "step": "vegetal_decoration",
+  "forge:condition": {
+    "type": "wild_reaches:config",
+    "config": "wild_reaches:hazel"
+  }
+}

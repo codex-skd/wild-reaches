@@ -1,0 +1,36 @@
+{
+  "criteria": {
+    "has_hazel_planks": {
+      "conditions": {
+        "items": [
+          {
+            "items": "wild_reaches:hazel_planks"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "wild_reaches:crafting/hazel_sign"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "forge:condition": {
+    "config": "wild_reaches:hazel",
+    "type": "wild_reaches:config"
+  },
+  "parent": "minecraft:recipes/root",
+  "requirements": [
+    [
+      "has_hazel_planks",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "wild_reaches:crafting/hazel_sign"
+    ]
+  }
+}

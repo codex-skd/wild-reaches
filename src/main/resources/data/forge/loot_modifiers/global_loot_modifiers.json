@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "entries": [
+    "wild_reaches:fern_fiddlehead",
+    "wild_reaches:remove_oak_apples",
+    "wild_reaches:taffy_simple_dungeon",
+    "wild_reaches:taffy_abandoned_mineshaft",
+    "wild_reaches:taffy_bastion_other",
+    "wild_reaches:taffy_desert_pyramid",
+    "wild_reaches:taffy_jungle_temple",
+    "wild_reaches:taffy_ruined_portal",
+    "wild_reaches:taffy_igloo_structure",
+    "wild_reaches:taffy_stronghold_corridor",
+    "wild_reaches:taffy_woodland_mansion",
+    "wild_reaches:notch_carrot_simple_dungeon",
+    "wild_reaches:notch_carrot_abandoned_mineshaft",
+    "wild_reaches:notch_carrot_bastion_treasure",
+    "wild_reaches:notch_carrot_desert_pyramid",
+    "wild_reaches:notch_carrot_ruined_portal",
+    "wild_reaches:notch_carrot_woodland_mansion"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "forge:condition": {
+    "config": "wild_reaches:hanging_moss",
+    "type": "wild_reaches:config"
+  },
+  "ingredients": [
+    "minecraft:stone_bricks",
+    "wild_reaches:hanging_moss"
+  ],
+  "result": {
+    "id": "minecraft:mossy_stone_bricks"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

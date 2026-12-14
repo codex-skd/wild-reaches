@@ -1,0 +1,18 @@
+{
+  "forge:condition": {
+    "config": "wild_reaches:apple",
+    "type": "wild_reaches:config"
+  },
+  "key": {
+    "#": "minecraft:stick",
+    "P": "wild_reaches:apple_planks"
+  },
+  "pattern": [
+    "#P#",
+    "#P#"
+  ],
+  "result": {
+    "id": "wild_reaches:apple_fence_gate"
+  },
+  "type": "minecraft:crafting_shaped"
+}
