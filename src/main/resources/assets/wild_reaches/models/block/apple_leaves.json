@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/leaves",
+  "render_type": "wild_reaches:apple_leaves",
+  "textures": {
+    "all": "wild_reaches:block/apple_leaves"
+  }
+}

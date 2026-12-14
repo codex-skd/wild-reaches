@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "config": "wild_reaches:swamp_flowers",
+      "type": "wild_reaches:config"
+    }
+  ],
+  "ingredients": [
+    "minecraft:paper",
+    "wild_reaches:water_flag"
+  ],
+  "result": {
+    "id": "wild_reaches:fleur_de_lis_banner_pattern"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

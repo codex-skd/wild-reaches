@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "config": "wild_reaches:butterflies",
+      "type": "wild_reaches:config"
+    }
+  ],
+  "ingredients": [
+    "minecraft:paper",
+    "wild_reaches:bottled_butterfly"
+  ],
+  "result": {
+    "id": "wild_reaches:butterfly_banner_pattern"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

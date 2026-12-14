@@ -1,0 +1,38 @@
+{
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "wild_reaches:crafting/mossy_gravel_from_vine"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_vine": {
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:vine"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "neoforge:conditions": [
+    {
+      "config": "wild_reaches:mossy_gravel",
+      "type": "wild_reaches:config"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "requirements": [
+    [
+      "has_vine",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "wild_reaches:crafting/mossy_gravel_from_vine"
+    ]
+  }
+}

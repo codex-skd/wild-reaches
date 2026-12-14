@@ -1,0 +1,8 @@
+{
+  "parent": "wild_reaches:block/vertical_slab",
+  "textures": {
+    "side": "wild_reaches:block/hazel_planks",
+    "bottom": "wild_reaches:block/hazel_planks",
+    "top": "wild_reaches:block/hazel_planks"
+  }
+}

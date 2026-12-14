@@ -1,0 +1,11 @@
+{
+  "model": {
+    "model": "wild_reaches:item/wreath",
+    "tints": [
+      {
+        "type": "wild_reaches:wreath"
+      }
+    ],
+    "type": "minecraft:model"
+  }
+}

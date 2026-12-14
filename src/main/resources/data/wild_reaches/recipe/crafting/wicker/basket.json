@@ -1,0 +1,29 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:and",
+      "values": [
+        {
+          "config": "wild_reaches:swamp_reeds",
+          "type": "wild_reaches:config"
+        },
+        {
+          "config": "wild_reaches:basket",
+          "type": "wild_reaches:config"
+        }
+      ]
+    }
+  ],
+  "key": {
+    "R": "wild_reaches:swamp_reeds"
+  },
+  "pattern": [
+    "R R",
+    "RRR"
+  ],
+  "result": {
+    "count": 1,
+    "id": "wild_reaches:basket"
+  },
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,72 @@
+{
+  "variants": {
+    "lily_pads=1": [
+      {
+        "model": "wild_reaches:block/small_lilypad_1"
+      },
+      {
+        "model": "wild_reaches:block/small_lilypad_1",
+        "y": 90
+      },
+      {
+        "model": "wild_reaches:block/small_lilypad_1",
+        "y": 180
+      },
+      {
+        "model": "wild_reaches:block/small_lilypad_1",
+        "y": 270
+      }
+    ],
+    "lily_pads=2": [
+      {
+        "model": "wild_reaches:block/small_lilypad_2"
+      },
+      {
+        "model": "wild_reaches:block/small_lilypad_2",
+        "y": 90
+      },
+      {
+        "model": "wild_reaches:block/small_lilypad_2",
+        "y": 180
+      },
+      {
+        "model": "wild_reaches:block/small_lilypad_2",
+        "y": 270
+      }
+    ],
+    "lily_pads=3": [
+      {
+        "model": "wild_reaches:block/small_lilypad_3"
+      },
+      {
+        "model": "wild_reaches:block/small_lilypad_3",
+        "y": 90
+      },
+      {
+        "model": "wild_reaches:block/small_lilypad_3",
+        "y": 180
+      },
+      {
+        "model": "wild_reaches:block/small_lilypad_3",
+        "y": 270
+      }
+    ],
+    "lily_pads=4": [
+      {
+        "model": "wild_reaches:block/small_lilypad_4"
+      },
+      {
+        "model": "wild_reaches:block/small_lilypad_4",
+        "y": 90
+      },
+      {
+        "model": "wild_reaches:block/small_lilypad_4",
+        "y": 180
+      },
+      {
+        "model": "wild_reaches:block/small_lilypad_4",
+        "y": 270
+      }
+    ]
+  }
+}

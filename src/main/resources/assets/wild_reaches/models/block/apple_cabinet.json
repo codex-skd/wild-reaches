@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "side": "wild_reaches:block/apple_cabinet_side",
+    "front": "wild_reaches:block/apple_cabinet_front",
+    "top": "wild_reaches:block/apple_cabinet_top"
+  }
+}

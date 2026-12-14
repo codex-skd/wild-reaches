@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "config": "wild_reaches:hazel",
+      "type": "wild_reaches:config"
+    }
+  ],
+  "key": {
+    "#": "minecraft:stick",
+    "P": "wild_reaches:hazel_planks"
+  },
+  "pattern": [
+    "P#P",
+    "P#P"
+  ],
+  "result": {
+    "count": 3,
+    "id": "wild_reaches:hazel_fence"
+  },
+  "type": "minecraft:crafting_shaped"
+}

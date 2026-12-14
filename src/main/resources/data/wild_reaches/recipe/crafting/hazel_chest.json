@@ -1,0 +1,38 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:and",
+      "values": [
+        {
+          "config": "wild_reaches:hazel",
+          "type": "wild_reaches:config"
+        },
+        {
+          "type": "neoforge:or",
+          "values": [
+            {
+              "modid": "quark",
+              "type": "neoforge:mod_loaded"
+            },
+            {
+              "modid": "woodworks",
+              "type": "neoforge:mod_loaded"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "key": {
+    "P": "wild_reaches:hazel_planks"
+  },
+  "pattern": [
+    "PPP",
+    "P P",
+    "PPP"
+  ],
+  "result": {
+    "id": "wild_reaches:hazel_chest"
+  },
+  "type": "minecraft:crafting_shaped"
+}

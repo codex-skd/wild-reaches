@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "config": "wild_reaches:ginkgo",
+      "type": "wild_reaches:config"
+    }
+  ],
+  "ingredients": [
+    "wild_reaches:ginkgo_planks"
+  ],
+  "result": {
+    "id": "wild_reaches:ginkgo_button"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

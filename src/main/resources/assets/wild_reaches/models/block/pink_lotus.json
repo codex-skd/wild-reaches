@@ -1,0 +1,7 @@
+{
+  "render_type": "minecraft:cutout",
+  "parent": "wild_reaches:block/lotus",
+  "textures": {
+    "flower": "wild_reaches:block/pink_lotus_flower"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:and",
+      "values": [
+        {
+          "config": "wild_reaches:apple",
+          "type": "wild_reaches:config"
+        },
+        {
+          "type": "neoforge:or",
+          "values": [
+            {
+              "modid": "quark",
+              "type": "neoforge:mod_loaded"
+            },
+            {
+              "modid": "woodworks",
+              "type": "neoforge:mod_loaded"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "ingredients": [
+    "wild_reaches:apple_chest",
+    "minecraft:tripwire_hook"
+  ],
+  "result": {
+    "id": "wild_reaches:apple_trapped_chest"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

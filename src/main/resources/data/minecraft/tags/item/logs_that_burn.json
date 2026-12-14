@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "#wild_reaches:apple_logs",
+    "#wild_reaches:hazel_logs",
+    "#wild_reaches:larch_logs",
+    "#wild_reaches:ginkgo_logs"
+  ]
+}

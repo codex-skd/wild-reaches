@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "config": "wild_reaches:alpine_flowers",
+      "type": "wild_reaches:config"
+    }
+  ],
+  "group": "white_dye",
+  "ingredients": [
+    "wild_reaches:edelweiss"
+  ],
+  "result": {
+    "id": "minecraft:white_dye"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,20 @@
+{
+  "neoforge:conditions": [
+    {
+      "config": "wild_reaches:apple",
+      "type": "wild_reaches:config"
+    }
+  ],
+  "key": {
+    "L": "wild_reaches:apple_log"
+  },
+  "pattern": [
+    "LL",
+    "LL"
+  ],
+  "result": {
+    "count": 3,
+    "id": "wild_reaches:apple_wood"
+  },
+  "type": "minecraft:crafting_shaped"
+}

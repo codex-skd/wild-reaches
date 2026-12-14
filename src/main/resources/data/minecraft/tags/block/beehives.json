@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "wild_reaches:apple_beehive",
+    "wild_reaches:hazel_beehive",
+    "wild_reaches:larch_beehive",
+    "wild_reaches:ginkgo_beehive"
+  ]
+}

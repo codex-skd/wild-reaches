@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "config": "wild_reaches:sweet_peas",
+      "type": "wild_reaches:config"
+    }
+  ],
+  "group": "blue_dye",
+  "ingredients": [
+    "wild_reaches:blue_sweet_peas"
+  ],
+  "result": {
+    "id": "minecraft:blue_dye"
+  },
+  "type": "minecraft:crafting_shapeless"
+}
