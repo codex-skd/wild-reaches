@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=upper": {
+      "model": "wild_reaches:block/white_rhododendron_top"
+    },
+    "half=lower": {
+      "model": "wild_reaches:block/white_rhododendron_bottom"
+    }
+  }
+}

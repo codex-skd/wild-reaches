@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:weighted",
+    "entries": [
+      {
+        "data": {
+          "id": "wild_reaches:magenta_saxifrage"
+        },
+        "weight": 1
+      },
+      {
+        "data": {
+          "id": "wild_reaches:yellow_saxifrage"
+        },
+        "weight": 1
+      },
+      {
+        "data": {
+          "id": "minecraft:short_grass"
+        },
+        "weight": 2
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:weighted",
+    "entries": [
+      {
+        "data": {
+          "id": "minecraft:rose_bush"
+        },
+        "weight": 3
+      },
+      {
+        "data": {
+          "id": "minecraft:lilac"
+        },
+        "weight": 2
+      },
+      {
+        "data": {
+          "id": "minecraft:peony"
+        },
+        "weight": 2
+      }
+    ]
+  }
+}

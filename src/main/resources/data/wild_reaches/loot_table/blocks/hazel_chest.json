@@ -1,0 +1,23 @@
+{
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "modifier": {
+            "type": "minecraft:copy_name",
+            "source": "block_entity"
+          },
+          "name": "wild_reaches:hazel_chest",
+          "type": "minecraft:item"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "wild_reaches:blocks/hazel_chest",
+  "type": "minecraft:block"
+}

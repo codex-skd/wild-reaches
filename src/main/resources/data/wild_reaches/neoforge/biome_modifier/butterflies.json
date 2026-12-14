@@ -1,0 +1,21 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#wild_reaches:spawns_butterflies",
+  "spawners": [
+    {
+      "type": "wild_reaches:butterfly",
+      "weight": 10,
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 4,
+        "max_inclusive": 8
+      }
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "wild_reaches:config",
+      "config": "wild_reaches:butterflies"
+    }
+  ]
+}

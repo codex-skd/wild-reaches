@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "wild_reaches:block/wicker_lantern"
+    },
+    "hanging=true": {
+      "model": "wild_reaches:block/wicker_lantern_hanging"
+    }
+  }
+}

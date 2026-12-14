@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:random_selector",
+  "default": "wild_reaches:larch_checked",
+  "features": [
+    {
+      "chance": 0.6,
+      "feature": "wild_reaches:larch_tall_checked",
+      "placement": []
+    },
+    {
+      "chance": 0.2,
+      "feature": "wild_reaches:mega_larch_checked",
+      "placement": []
+    }
+  ]
+}

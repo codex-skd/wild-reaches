@@ -1,0 +1,6 @@
+{
+  "parent": "wild_reaches:block/apple_small",
+  "textures": {
+    "apple": "wild_reaches:block/apple_stage0"
+  }
+}

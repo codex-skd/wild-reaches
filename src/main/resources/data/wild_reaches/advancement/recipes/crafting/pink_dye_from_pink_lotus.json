@@ -1,0 +1,38 @@
+{
+  "criteria": {
+    "has_pink_lotus": {
+      "conditions": {
+        "items": [
+          {
+            "items": "wild_reaches:pink_lotus"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "wild_reaches:crafting/pink_dye_from_pink_lotus"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "neoforge:conditions": [
+    {
+      "config": "wild_reaches:lotus",
+      "type": "wild_reaches:config"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "requirements": [
+    [
+      "has_pink_lotus",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "wild_reaches:crafting/pink_dye_from_pink_lotus"
+    ]
+  }
+}

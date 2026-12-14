@@ -1,0 +1,12 @@
+{
+  "gives": {
+    "id": "wild_reaches:hazel_sapling"
+  },
+  "max_uses": 8,
+  "reputation_discount": 0.15,
+  "wants": {
+    "count": 1,
+    "id": "minecraft:emerald"
+  },
+  "xp": 1
+}

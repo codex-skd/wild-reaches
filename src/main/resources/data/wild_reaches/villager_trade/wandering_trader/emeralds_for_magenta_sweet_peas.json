@@ -1,0 +1,12 @@
+{
+  "gives": {
+    "id": "wild_reaches:magenta_sweet_peas"
+  },
+  "max_uses": 5,
+  "reputation_discount": 0.15,
+  "wants": {
+    "count": 3,
+    "id": "minecraft:emerald"
+  },
+  "xp": 1
+}

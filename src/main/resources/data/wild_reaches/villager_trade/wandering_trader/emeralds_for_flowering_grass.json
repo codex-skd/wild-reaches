@@ -1,0 +1,13 @@
+{
+  "gives": {
+    "count": 3,
+    "id": "wild_reaches:flowering_grass"
+  },
+  "max_uses": 6,
+  "reputation_discount": 0.15,
+  "wants": {
+    "count": 3,
+    "id": "minecraft:emerald"
+  },
+  "xp": 1
+}

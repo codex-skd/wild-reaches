@@ -1,0 +1,56 @@
+{
+  "criteria": {
+    "has_ginkgo_planks": {
+      "conditions": {
+        "items": [
+          {
+            "items": "wild_reaches:ginkgo_planks"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "wild_reaches:crafting/ginkgo_chest"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:and",
+      "values": [
+        {
+          "config": "wild_reaches:ginkgo",
+          "type": "wild_reaches:config"
+        },
+        {
+          "type": "neoforge:or",
+          "values": [
+            {
+              "modid": "quark",
+              "type": "neoforge:mod_loaded"
+            },
+            {
+              "modid": "woodworks",
+              "type": "neoforge:mod_loaded"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "requirements": [
+    [
+      "has_ginkgo_planks",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "wild_reaches:crafting/ginkgo_chest"
+    ]
+  }
+}

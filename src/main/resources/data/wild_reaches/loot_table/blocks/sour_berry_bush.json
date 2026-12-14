@@ -1,0 +1,81 @@
+{
+  "modifier": {
+    "type": "minecraft:explosion_decay"
+  },
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "wild_reaches:sour_berry_bush",
+        "state": {
+          "age": "3"
+        }
+      },
+      "entries": [
+        {
+          "name": "wild_reaches:sour_berries",
+          "type": "minecraft:item"
+        }
+      ],
+      "modifier": [
+        {
+          "type": "minecraft:set_count",
+          "add": false,
+          "count": {
+            "max": 3.0,
+            "min": 2.0,
+            "type": "minecraft:uniform"
+          }
+        },
+        {
+          "type": "minecraft:apply_bonus",
+          "enchantment": "minecraft:fortune",
+          "formula": "minecraft:uniform_bonus_count",
+          "parameters": {
+            "bonusMultiplier": 1
+          }
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "wild_reaches:sour_berry_bush",
+        "state": {
+          "age": "2"
+        }
+      },
+      "entries": [
+        {
+          "name": "wild_reaches:sour_berries",
+          "type": "minecraft:item"
+        }
+      ],
+      "modifier": [
+        {
+          "type": "minecraft:set_count",
+          "add": false,
+          "count": {
+            "max": 2.0,
+            "min": 1.0,
+            "type": "minecraft:uniform"
+          }
+        },
+        {
+          "type": "minecraft:apply_bonus",
+          "enchantment": "minecraft:fortune",
+          "formula": "minecraft:uniform_bonus_count",
+          "parameters": {
+            "bonusMultiplier": 1
+          }
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "wild_reaches:blocks/sour_berry_bush",
+  "type": "minecraft:block"
+}

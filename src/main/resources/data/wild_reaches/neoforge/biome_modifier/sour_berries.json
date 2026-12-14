@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_taiga",
+  "features": "wild_reaches:sour_berries",
+  "step": "vegetal_decoration",
+  "neoforge:conditions": [
+    {
+      "type": "wild_reaches:config",
+      "config": "wild_reaches:sour_berries"
+    }
+  ]
+}

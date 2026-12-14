@@ -1,0 +1,11 @@
+{
+  "ingredients": [
+    "wild_reaches:sour_berries",
+    "minecraft:sugar",
+    "#c:eggs"
+  ],
+  "result": {
+    "id": "wild_reaches:sour_berry_pie"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

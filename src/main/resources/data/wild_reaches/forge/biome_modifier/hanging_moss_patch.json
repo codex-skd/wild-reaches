@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "minecraft:lush_caves"
+  ],
+  "features": "wild_reaches:hanging_moss_patch",
+  "step": "vegetal_decoration",
+  "forge:condition": {
+    "config": "wild_reaches:hanging_moss",
+    "type": "wild_reaches:config"
+  }
+}

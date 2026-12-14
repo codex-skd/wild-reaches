@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    "wild_reaches:dandelion_puff",
+    "wild_reaches:chicory",
+    "wild_reaches:yarrow",
+    "wild_reaches:daffodil",
+    "wild_reaches:yellow_primrose",
+    "wild_reaches:pink_primrose",
+    "wild_reaches:purple_primrose",
+    "wild_reaches:foxglove",
+    "wild_reaches:wild_garlic",
+    "wild_reaches:marigold",
+    "wild_reaches:snapdragon",
+    "wild_reaches:blue_iris",
+    "wild_reaches:purple_iris",
+    "wild_reaches:black_iris",
+    "wild_reaches:alpine_pink",
+    "wild_reaches:aster",
+    "wild_reaches:gentian",
+    "wild_reaches:edelweiss",
+    "wild_reaches:yellow_saxifrage",
+    "wild_reaches:magenta_saxifrage",
+    "wild_reaches:forget_me_not",
+    "wild_reaches:globeflower",
+    "wild_reaches:heather",
+    "wild_reaches:white_dryad"
+  ]
+}

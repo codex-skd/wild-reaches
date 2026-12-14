@@ -1,0 +1,38 @@
+{
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "wild_reaches:crafting/white_dye_from_white_sweet_peas"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_white_sweet_peas": {
+      "conditions": {
+        "items": [
+          {
+            "items": "wild_reaches:white_sweet_peas"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "neoforge:conditions": [
+    {
+      "config": "wild_reaches:sweet_peas",
+      "type": "wild_reaches:config"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "requirements": [
+    [
+      "has_white_sweet_peas",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "wild_reaches:crafting/white_dye_from_white_sweet_peas"
+    ]
+  }
+}

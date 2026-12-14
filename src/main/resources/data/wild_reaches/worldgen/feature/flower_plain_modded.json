@@ -1,0 +1,56 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:noise_threshold",
+    "default_state": {
+      "id": "minecraft:dandelion"
+    },
+    "high_chance": 0.33333334,
+    "high_states": [
+      {
+        "id": "minecraft:poppy"
+      },
+      {
+        "id": "minecraft:azure_bluet"
+      },
+      {
+        "id": "minecraft:oxeye_daisy"
+      },
+      {
+        "id": "minecraft:cornflower"
+      },
+      {
+        "id": "wild_reaches:chicory"
+      },
+      {
+        "id": "wild_reaches:yarrow"
+      },
+      {
+        "id": "wild_reaches:dandelion_puff"
+      }
+    ],
+    "low_states": [
+      {
+        "id": "minecraft:orange_tulip"
+      },
+      {
+        "id": "minecraft:red_tulip"
+      },
+      {
+        "id": "minecraft:pink_tulip"
+      },
+      {
+        "id": "minecraft:white_tulip"
+      },
+      {
+        "id": "wild_reaches:daffodil"
+      }
+    ],
+    "noise": {
+      "base_octave": 0
+    },
+    "scale": 0.005,
+    "seed": 2345,
+    "threshold": -0.8
+  }
+}

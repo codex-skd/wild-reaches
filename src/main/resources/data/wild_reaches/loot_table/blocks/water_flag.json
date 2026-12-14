@@ -1,0 +1,26 @@
+{
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "wild_reaches:water_flag",
+            "state": {
+              "half": "lower"
+            }
+          },
+          "name": "wild_reaches:water_flag",
+          "type": "minecraft:item"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "wild_reaches:blocks/water_flag",
+  "type": "minecraft:block"
+}

@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "config": "wild_reaches:alpine_flowers",
+      "type": "wild_reaches:config"
+    }
+  ],
+  "group": "light_gray_dye",
+  "ingredients": [
+    "wild_reaches:yellow_saxifrage"
+  ],
+  "result": {
+    "id": "minecraft:light_gray_dye"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

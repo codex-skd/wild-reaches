@@ -1,0 +1,20 @@
+{
+  "neoforge:conditions": [
+    {
+      "config": "wild_reaches:hazel",
+      "type": "wild_reaches:config"
+    }
+  ],
+  "key": {
+    "#": "minecraft:wheat",
+    "X": "wild_reaches:hazelnut"
+  },
+  "pattern": [
+    "#X#"
+  ],
+  "result": {
+    "count": 8,
+    "id": "wild_reaches:hazelnut_cookie"
+  },
+  "type": "minecraft:crafting_shaped"
+}

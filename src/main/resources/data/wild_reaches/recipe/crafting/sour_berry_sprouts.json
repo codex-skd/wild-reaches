@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "config": "wild_reaches:sour_berries",
+      "type": "wild_reaches:config"
+    }
+  ],
+  "ingredients": [
+    "wild_reaches:sour_berries"
+  ],
+  "result": {
+    "id": "wild_reaches:sour_berry_sprouts"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

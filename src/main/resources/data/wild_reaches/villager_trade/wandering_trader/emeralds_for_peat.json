@@ -1,0 +1,13 @@
+{
+  "gives": {
+    "count": 4,
+    "id": "wild_reaches:peat"
+  },
+  "max_uses": 3,
+  "reputation_discount": 0.15,
+  "wants": {
+    "count": 2,
+    "id": "minecraft:emerald"
+  },
+  "xp": 1
+}
