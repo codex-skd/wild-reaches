@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/door_bottom_left_open",
+  "render_type": "wild_reaches:ginkgo_door",
+  "textures": {
+    "bottom": "wild_reaches:block/ginkgo_door_bottom",
+    "top": "wild_reaches:block/ginkgo_door_top"
+  }
+}

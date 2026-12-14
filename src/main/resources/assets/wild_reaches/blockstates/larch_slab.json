@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=top": {
+      "model": "wild_reaches:block/larch_slab_top"
+    },
+    "type=bottom": {
+      "model": "wild_reaches:block/larch_slab"
+    },
+    "type=double": {
+      "model": "wild_reaches:block/larch_planks"
+    }
+  }
+}

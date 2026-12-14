@@ -1,0 +1,12 @@
+{
+  "gives": {
+    "id": "wild_reaches:taffy"
+  },
+  "max_uses": 3.0,
+  "reputation_discount": 0.15,
+  "wants": {
+    "count": 2.0,
+    "id": "minecraft:emerald"
+  },
+  "xp": 1.0
+}

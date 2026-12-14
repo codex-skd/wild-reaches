@@ -1,0 +1,15 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "dyeable": {
+          "color_when_undyed": 16776960
+        },
+        "texture": "wild_reaches:wreath"
+      },
+      {
+        "texture": "wild_reaches:wreath_overlay"
+      }
+    ]
+  }
+}

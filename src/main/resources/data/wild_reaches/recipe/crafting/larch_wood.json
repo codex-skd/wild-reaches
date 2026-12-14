@@ -1,0 +1,18 @@
+{
+  "forge:condition": {
+    "config": "wild_reaches:larch",
+    "type": "wild_reaches:config"
+  },
+  "key": {
+    "L": "wild_reaches:larch_log"
+  },
+  "pattern": [
+    "LL",
+    "LL"
+  ],
+  "result": {
+    "count": 3,
+    "id": "wild_reaches:larch_wood"
+  },
+  "type": "minecraft:crafting_shaped"
+}

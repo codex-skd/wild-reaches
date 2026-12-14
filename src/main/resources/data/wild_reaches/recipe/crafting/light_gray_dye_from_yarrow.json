@@ -1,0 +1,14 @@
+{
+  "forge:condition": {
+    "config": "wild_reaches:field_flowers",
+    "type": "wild_reaches:config"
+  },
+  "group": "light_gray_dye",
+  "ingredients": [
+    "wild_reaches:yarrow"
+  ],
+  "result": {
+    "id": "minecraft:light_gray_dye"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,16 @@
+{
+  "forge:condition": {
+    "config": "wild_reaches:vanilla_foods",
+    "type": "wild_reaches:config"
+  },
+  "ingredients": [
+    "minecraft:bowl",
+    "minecraft:sweet_berries",
+    "minecraft:sugar",
+    "minecraft:snowball"
+  ],
+  "result": {
+    "id": "wild_reaches:berry_sorbet"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

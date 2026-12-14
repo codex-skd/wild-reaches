@@ -1,0 +1,14 @@
+{
+  "forge:condition": {
+    "config": "wild_reaches:lotus",
+    "type": "wild_reaches:config"
+  },
+  "group": "white_dye",
+  "ingredients": [
+    "wild_reaches:white_lotus"
+  ],
+  "result": {
+    "id": "minecraft:white_dye"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

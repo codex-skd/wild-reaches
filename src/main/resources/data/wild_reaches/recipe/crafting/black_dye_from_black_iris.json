@@ -1,0 +1,14 @@
+{
+  "forge:condition": {
+    "config": "wild_reaches:savanna_flowers",
+    "type": "wild_reaches:config"
+  },
+  "group": "black_dye",
+  "ingredients": [
+    "wild_reaches:black_iris"
+  ],
+  "result": {
+    "id": "minecraft:black_dye"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

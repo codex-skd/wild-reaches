@@ -1,0 +1,8 @@
+{
+  "render_type": "minecraft:cutout",
+  "parent": "minecraft:block/vine",
+  "textures": {
+    "vine": "wild_reaches:block/light_blue_sweet_peas_cut",
+    "particle": "#vine"
+  }
+}

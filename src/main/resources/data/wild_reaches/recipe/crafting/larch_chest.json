@@ -1,0 +1,36 @@
+{
+  "forge:condition": {
+    "type": "forge:and",
+    "values": [
+      {
+        "config": "wild_reaches:larch",
+        "type": "wild_reaches:config"
+      },
+      {
+        "type": "forge:or",
+        "values": [
+          {
+            "modid": "quark",
+            "type": "forge:mod_loaded"
+          },
+          {
+            "modid": "woodworks",
+            "type": "forge:mod_loaded"
+          }
+        ]
+      }
+    ]
+  },
+  "key": {
+    "P": "wild_reaches:larch_planks"
+  },
+  "pattern": [
+    "PPP",
+    "P P",
+    "PPP"
+  ],
+  "result": {
+    "id": "wild_reaches:larch_chest"
+  },
+  "type": "minecraft:crafting_shaped"
+}
