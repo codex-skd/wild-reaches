@@ -1,0 +1,56 @@
+{
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "children": [
+            {
+              "condition": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "predicates": {
+                    "minecraft:enchantments": [
+                      {
+                        "enchantments": "minecraft:silk_touch",
+                        "levels": {
+                          "min": 1
+                        }
+                      }
+                    ]
+                  }
+                }
+              },
+              "modifier": [
+                {
+                  "type": "minecraft:copy_components",
+                  "include": [
+                    "minecraft:bees"
+                  ],
+                  "source": "block_entity"
+                },
+                {
+                  "type": "minecraft:copy_state",
+                  "block": "wild_reaches:larch_beehive",
+                  "properties": [
+                    "honey_level"
+                  ]
+                }
+              ],
+              "name": "wild_reaches:larch_beehive",
+              "type": "minecraft:item"
+            },
+            {
+              "name": "wild_reaches:larch_beehive",
+              "type": "minecraft:item"
+            }
+          ],
+          "type": "minecraft:alternatives"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "wild_reaches:blocks/larch_beehive",
+  "type": "minecraft:block"
+}

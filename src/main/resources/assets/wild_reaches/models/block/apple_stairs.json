@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "side": "wild_reaches:block/apple_planks",
+    "bottom": "wild_reaches:block/apple_planks",
+    "top": "wild_reaches:block/apple_planks"
+  }
+}

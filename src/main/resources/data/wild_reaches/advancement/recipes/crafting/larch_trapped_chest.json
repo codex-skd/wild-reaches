@@ -1,0 +1,60 @@
+{
+  "criteria": {
+    "has_larch_planks": {
+      "conditions": {
+        "items": [
+          {
+            "items": "wild_reaches:larch_planks"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "wild_reaches:crafting/larch_trapped_chest"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "parent": "minecraft:recipes/root",
+  "requirements": [
+    [
+      "has_larch_planks",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "wild_reaches:crafting/larch_trapped_chest"
+    ]
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:and",
+      "values": [
+        {
+          "condition": "wild_reaches:config",
+          "config": "wild_reaches:larch"
+        },
+        {
+          "condition": "fabric:or",
+          "values": [
+            {
+              "condition": "fabric:all_mods_loaded",
+              "values": [
+                "quark"
+              ]
+            },
+            {
+              "condition": "fabric:all_mods_loaded",
+              "values": [
+                "woodworks"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

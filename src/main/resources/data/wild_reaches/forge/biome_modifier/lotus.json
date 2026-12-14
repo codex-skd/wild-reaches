@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_jungle",
+  "features": "wild_reaches:lotus",
+  "step": "vegetal_decoration",
+  "forge:condition": {
+    "type": "wild_reaches:config",
+    "config": "wild_reaches:lotus"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "group": "magenta_dye",
+  "ingredients": [
+    "wild_reaches:magenta_saxifrage"
+  ],
+  "result": {
+    "id": "minecraft:magenta_dye"
+  },
+  "type": "minecraft:crafting_shapeless",
+  "fabric:load_conditions": [
+    {
+      "condition": "wild_reaches:config",
+      "config": "wild_reaches:alpine_flowers"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:random_selector",
+  "default": "wild_reaches:ginkgo_checked",
+  "features": [
+    {
+      "chance": 0.1,
+      "feature": "minecraft:oak_bees_002",
+      "placement": []
+    },
+    {
+      "chance": 0.33,
+      "feature": "minecraft:jungle_bush",
+      "placement": []
+    }
+  ]
+}

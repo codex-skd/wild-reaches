@@ -1,0 +1,38 @@
+{
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "wild_reaches:crafting/fleur_de_lis_banner_pattern"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_water_flag": {
+      "conditions": {
+        "items": [
+          {
+            "items": "wild_reaches:water_flag"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "parent": "minecraft:recipes/root",
+  "requirements": [
+    [
+      "has_water_flag",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "wild_reaches:crafting/fleur_de_lis_banner_pattern"
+    ]
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "wild_reaches:config",
+      "config": "wild_reaches:swamp_flowers"
+    }
+  ]
+}

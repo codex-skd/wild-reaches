@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cactus",
+  "textures": {
+    "top": "wild_reaches:block/smooth_cactus_top",
+    "side": "wild_reaches:block/smooth_cactus_side",
+    "particle": "#side"
+  }
+}

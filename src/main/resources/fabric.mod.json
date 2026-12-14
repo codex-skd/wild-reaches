@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "wild_reaches",
+  "version": "${version}",
+  "name": "Wild Reaches",
+  "description": "Nature and exploration expansion, a port of Terra Incognita to Minecraft 26.3.",
+  "authors": [
+    "Azmalent (original Terra Incognita)",
+    "Stalking Dragons"
+  ],
+  "contact": {
+  },
+  "license": "GPL-3.0",
+  "icon": "wild_reaches.png",
+  "environment": "*",
+  "accessWidener": "wild_reaches.accesswidener",
+  "mixins": [
+    "wild_reaches.mixins.json"
+  ],
+  "entrypoints": {
+    "main": [
+      "com.skd.wildreaches.WildReaches"
+    ],
+    "client": [
+      "com.skd.wildreaches.client.ClientModEvents"
+    ],
+    "terrablender": [
+      "com.skd.wildreaches.core.registry.ModRegions"
+    ],
+    "jei_mod_plugin": [
+      "com.skd.wildreaches.integration.jei.WRJeiPlugin"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "fabric-api": "*",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "terrablender": ">=26.3.0.0.9"
+  },
+  "suggests": {
+    "jei": "*"
+  },
+  "custom": {
+    "credits": "Port of Terra Incognita (GPL-3.0) by Azmalent, see LICENSE and NOTICE for attribution"
+  }
+}

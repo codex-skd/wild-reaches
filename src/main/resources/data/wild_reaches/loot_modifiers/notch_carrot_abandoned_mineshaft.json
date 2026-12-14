@@ -1,0 +1,12 @@
+{
+  "type": "wild_reaches:add_loot_chance",
+  "conditions": [],
+  "loot_table": "minecraft:chests/abandoned_mineshaft",
+  "item": {
+    "id": "wild_reaches:notch_carrot",
+    "count": 1
+  },
+  "chance": 0.01,
+  "count_min": 1,
+  "count_max": 1
+}

@@ -1,0 +1,10 @@
+{
+  "model": {
+    "base": "wild_reaches:item/chest",
+    "model": {
+      "texture": "wild_reaches:ginkgo/single",
+      "type": "minecraft:chest"
+    },
+    "type": "minecraft:special"
+  }
+}

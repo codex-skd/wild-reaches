@@ -1,0 +1,17 @@
+{
+  "group": "pink_dye",
+  "ingredients": [
+    "wild_reaches:oleander"
+  ],
+  "result": {
+    "count": 2,
+    "id": "minecraft:pink_dye"
+  },
+  "type": "minecraft:crafting_shapeless",
+  "fabric:load_conditions": [
+    {
+      "condition": "wild_reaches:config",
+      "config": "wild_reaches:savanna_flowers"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "ingredients": [
+    "minecraft:gravel",
+    "wild_reaches:hanging_moss"
+  ],
+  "result": {
+    "id": "wild_reaches:mossy_gravel"
+  },
+  "type": "minecraft:crafting_shapeless",
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:and",
+      "values": [
+        {
+          "condition": "wild_reaches:config",
+          "config": "wild_reaches:mossy_gravel"
+        },
+        {
+          "condition": "wild_reaches:config",
+          "config": "wild_reaches:hanging_moss"
+        }
+      ]
+    }
+  ]
+}

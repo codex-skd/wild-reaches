@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "wild_reaches:boreal_forest",
+    "wild_reaches:boreal_forest_clearing",
+    "wild_reaches:ginkgo_grove",
+    "wild_reaches:lush_plains",
+    "wild_reaches:snowy_boreal_forest",
+    "wild_reaches:snowy_boreal_forest_clearing"
+  ]
+}

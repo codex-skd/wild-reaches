@@ -1,0 +1,33 @@
+// Ported from Terra Incognita by Azmalent (GPL-3.0), https://github.com/Azmalent/terra-incognita
+package com.skd.wildreaches.core.registry;
+
+import net.minecraft.core.registries.Registries;
+import com.skd.wildreaches.WildReaches;
+import com.skd.wildreaches.common.entity.butterfly.AbstractButterfly;
+import com.skd.wildreaches.common.entity.butterfly.Butterfly;
+import com.skd.wildreaches.lib.registry.MobEntry;
+import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.MobCategory;
+import net.minecraft.world.entity.SpawnPlacementTypes;
+import net.minecraft.world.entity.SpawnPlacements;
+import net.minecraft.world.level.levelgen.Heightmap;
+import com.skd.wildreaches.lib.registry.DeferredRegister;
+
+
+public class ModEntities {
+    public static final DeferredRegister<EntityType<?>> ENTITIES =
+            WildReaches.REGISTRY_HELPER.getOrCreateRegistry(Registries.ENTITY_TYPE);
+
+
+    public static final MobEntry<Butterfly> BUTTERFLY = WildReaches.REGISTRY_HELPER.createMob("butterfly",
+            EntityType.Builder.<Butterfly>of(Butterfly::new, MobCategory.AMBIENT)
+                    .sized(0.5f, 0.5f)
+                    .clientTrackingRange(5))
+            .withSpawnEgg(0xc02f03, 0x0f1016)
+            .withAttributes(() -> AbstractButterfly.createAttributes().build())
+            .build();
+
+    public static void registerSpawnPlacements() {
+        SpawnPlacements.register(BUTTERFLY.get(), SpawnPlacementTypes.ON_GROUND, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, Butterfly::canSpawn);
+    }
+}

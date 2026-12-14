@@ -1,0 +1,256 @@
+{
+  "multipart": [
+    {
+      "when": {
+	    "cut": "false",
+        "up": "true"
+      },
+      "apply": {
+        "model": "wild_reaches:block/blue_sweet_peas",
+        "x": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+	    "cut": "false",
+        "up": "false",
+        "north": "false",
+        "west": "false",
+        "south": "false",
+        "east": "false"
+      },
+      "apply": {
+        "model": "wild_reaches:block/blue_sweet_peas",
+        "x": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+	    "cut": "false",
+        "north": "true"
+      },
+      "apply": {
+        "model": "wild_reaches:block/blue_sweet_peas"
+      }
+    },
+    {
+      "when": {
+	    "cut": "false",
+        "up": "false",
+        "north": "false",
+        "west": "false",
+        "south": "false",
+        "east": "false"
+      },
+      "apply": {
+        "model": "wild_reaches:block/blue_sweet_peas"
+      }
+    },
+    {
+      "when": {
+	    "cut": "false",
+        "west": "true"
+      },
+      "apply": {
+        "model": "wild_reaches:block/blue_sweet_peas",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+	    "cut": "false",
+        "up": "false",
+        "north": "false",
+        "west": "false",
+        "south": "false",
+        "east": "false"
+      },
+      "apply": {
+        "model": "wild_reaches:block/blue_sweet_peas",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+	    "cut": "false",
+        "south": "true"
+      },
+      "apply": {
+        "model": "wild_reaches:block/blue_sweet_peas",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+	    "cut": "false",
+        "up": "false",
+        "north": "false",
+        "west": "false",
+        "south": "false",
+        "east": "false"
+      },
+      "apply": {
+        "model": "wild_reaches:block/blue_sweet_peas",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+	    "cut": "false",
+        "east": "true"
+      },
+      "apply": {
+        "model": "wild_reaches:block/blue_sweet_peas",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+	    "cut": "false",
+        "up": "false",
+        "north": "false",
+        "west": "false",
+        "south": "false",
+        "east": "false"
+      },
+      "apply": {
+        "model": "wild_reaches:block/blue_sweet_peas",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+	    {
+      "when": {
+	    "cut": "false",
+        "up": "true"
+      },
+      "apply": {
+        "model": "wild_reaches:block/blue_sweet_peas",
+        "x": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+	    "cut": "false",
+        "up": "false",
+        "north": "false",
+        "west": "false",
+        "south": "false",
+        "east": "false"
+      },
+      "apply": {
+        "model": "wild_reaches:block/blue_sweet_peas",
+        "x": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+	    "cut": "true",
+        "north": "true"
+      },
+      "apply": {
+        "model": "wild_reaches:block/blue_sweet_peas_cut"
+      }
+    },
+    {
+      "when": {
+	    "cut": "true",
+        "up": "false",
+        "north": "false",
+        "west": "false",
+        "south": "false",
+        "east": "false"
+      },
+      "apply": {
+        "model": "wild_reaches:block/blue_sweet_peas_cut"
+      }
+    },
+    {
+      "when": {
+	    "cut": "true",
+        "west": "true"
+      },
+      "apply": {
+        "model": "wild_reaches:block/blue_sweet_peas_cut",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+	    "cut": "true",
+        "up": "false",
+        "north": "false",
+        "west": "false",
+        "south": "false",
+        "east": "false"
+      },
+      "apply": {
+        "model": "wild_reaches:block/blue_sweet_peas_cut",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+	    "cut": "true",
+        "south": "true"
+      },
+      "apply": {
+        "model": "wild_reaches:block/blue_sweet_peas_cut",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+	    "cut": "true",
+        "up": "false",
+        "north": "false",
+        "west": "false",
+        "south": "false",
+        "east": "false"
+      },
+      "apply": {
+        "model": "wild_reaches:block/blue_sweet_peas",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+	    "cut": "true",
+        "east": "true"
+      },
+      "apply": {
+        "model": "wild_reaches:block/blue_sweet_peas_cut",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+	    "cut": "true",
+        "up": "false",
+        "north": "false",
+        "west": "false",
+        "south": "false",
+        "east": "false"
+      },
+      "apply": {
+        "model": "wild_reaches:block/blue_sweet_peas_cut",
+        "y": 90,
+        "uvlock": true
+      }
+    }
+  ]
+}

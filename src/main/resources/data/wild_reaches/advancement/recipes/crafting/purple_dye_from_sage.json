@@ -1,0 +1,38 @@
+{
+  "criteria": {
+    "has_sage": {
+      "conditions": {
+        "items": [
+          {
+            "items": "wild_reaches:sage"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "wild_reaches:crafting/purple_dye_from_sage"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "parent": "minecraft:recipes/root",
+  "requirements": [
+    [
+      "has_sage",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "wild_reaches:crafting/purple_dye_from_sage"
+    ]
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "wild_reaches:config",
+      "config": "wild_reaches:savanna_flowers"
+    }
+  ]
+}

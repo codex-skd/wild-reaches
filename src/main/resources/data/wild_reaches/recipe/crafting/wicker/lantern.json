@@ -1,0 +1,21 @@
+{
+  "key": {
+    "#": "minecraft:torch",
+    "X": "wild_reaches:swamp_reeds"
+  },
+  "pattern": [
+    "XXX",
+    "X#X",
+    "XXX"
+  ],
+  "result": {
+    "id": "wild_reaches:wicker_lantern"
+  },
+  "type": "minecraft:crafting_shaped",
+  "fabric:load_conditions": [
+    {
+      "condition": "wild_reaches:config",
+      "config": "wild_reaches:swamp_reeds"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "model": {
+    "model": "wild_reaches:item/flowering_grass",
+    "tints": [
+      {
+        "type": "wild_reaches:grass"
+      }
+    ],
+    "type": "minecraft:model"
+  }
+}

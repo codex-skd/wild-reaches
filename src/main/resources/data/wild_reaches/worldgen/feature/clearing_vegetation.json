@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:dual_noise",
+    "noise": {
+      "base_octave": -3
+    },
+    "scale": 1.0,
+    "seed": 2345,
+    "slow_noise": {
+      "base_octave": -10
+    },
+    "slow_scale": 1.0,
+    "states": [
+      {
+        "id": "wild_reaches:heather"
+      },
+      {
+        "id": "minecraft:short_grass"
+      },
+      {
+        "id": "wild_reaches:fireweed"
+      },
+      {
+        "id": "minecraft:fern"
+      }
+    ],
+    "variety": {
+      "max_inclusive": 3,
+      "min_inclusive": 1
+    }
+  }
+}

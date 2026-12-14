@@ -1,0 +1,42 @@
+{
+  "key": {
+    "P": "wild_reaches:hazel_planks"
+  },
+  "pattern": [
+    "PPP",
+    "P P",
+    "PPP"
+  ],
+  "result": {
+    "id": "wild_reaches:hazel_chest"
+  },
+  "type": "minecraft:crafting_shaped",
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:and",
+      "values": [
+        {
+          "condition": "wild_reaches:config",
+          "config": "wild_reaches:hazel"
+        },
+        {
+          "condition": "fabric:or",
+          "values": [
+            {
+              "condition": "fabric:all_mods_loaded",
+              "values": [
+                "quark"
+              ]
+            },
+            {
+              "condition": "fabric:all_mods_loaded",
+              "values": [
+                "woodworks"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

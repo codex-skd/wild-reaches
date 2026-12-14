@@ -1,0 +1,62 @@
+{
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "children": [
+            {
+              "condition": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "predicates": {
+                    "minecraft:enchantments": [
+                      {
+                        "enchantments": "minecraft:silk_touch",
+                        "levels": {
+                          "min": 1
+                        }
+                      }
+                    ]
+                  }
+                }
+              },
+              "name": "wild_reaches:mossy_gravel",
+              "type": "minecraft:item"
+            },
+            {
+              "children": [
+                {
+                  "condition": {
+                    "type": "minecraft:table_bonus",
+                    "chances": [
+                      0.1,
+                      0.14285715,
+                      0.25,
+                      1.0
+                    ],
+                    "enchantment": "minecraft:fortune"
+                  },
+                  "name": "minecraft:flint",
+                  "type": "minecraft:item"
+                },
+                {
+                  "name": "wild_reaches:mossy_gravel",
+                  "type": "minecraft:item"
+                }
+              ],
+              "condition": {
+                "type": "minecraft:survives_explosion"
+              },
+              "type": "minecraft:alternatives"
+            }
+          ],
+          "type": "minecraft:alternatives"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "wild_reaches:blocks/mossy_gravel",
+  "type": "minecraft:block"
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "wild_reaches:ginkgo_log",
+    "wild_reaches:stripped_ginkgo_log",
+    "wild_reaches:ginkgo_wood",
+    "wild_reaches:stripped_ginkgo_wood"
+  ]
+}

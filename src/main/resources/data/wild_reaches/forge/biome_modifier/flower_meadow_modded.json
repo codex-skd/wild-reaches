@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "minecraft:meadow"
+  ],
+  "features": "wild_reaches:flower_meadow_modded",
+  "step": "vegetal_decoration",
+  "forge:condition": {
+    "type": "wild_reaches:config",
+    "config": "wild_reaches:field_flowers"
+  }
+}

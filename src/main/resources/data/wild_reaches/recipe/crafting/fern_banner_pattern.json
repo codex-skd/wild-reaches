@@ -1,0 +1,16 @@
+{
+  "ingredients": [
+    "minecraft:paper",
+    "wild_reaches:fiddlehead"
+  ],
+  "result": {
+    "id": "wild_reaches:fern_banner_pattern"
+  },
+  "type": "minecraft:crafting_shapeless",
+  "fabric:load_conditions": [
+    {
+      "condition": "wild_reaches:config",
+      "config": "wild_reaches:fern_fiddleheads"
+    }
+  ]
+}

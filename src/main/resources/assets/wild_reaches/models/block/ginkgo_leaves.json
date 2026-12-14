@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/leaves",
+  "render_type": "wild_reaches:ginkgo_leaves",
+  "textures": {
+    "all": "wild_reaches:block/ginkgo_leaves"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "criteria": {
+    "has_globeflower": {
+      "conditions": {
+        "items": [
+          {
+            "items": "wild_reaches:globeflower"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "wild_reaches:crafting/orange_dye_from_globeflower"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "parent": "minecraft:recipes/root",
+  "requirements": [
+    [
+      "has_globeflower",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "wild_reaches:crafting/orange_dye_from_globeflower"
+    ]
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "wild_reaches:config",
+      "config": "wild_reaches:swamp_flowers"
+    }
+  ]
+}

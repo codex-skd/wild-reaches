@@ -1,0 +1,9 @@
+{
+  "type": "wild_reaches:remove_oak_apples",
+  "conditions": [
+    {
+      "type": "minecraft:match_block",
+      "blocks": "minecraft:oak_leaves"
+    }
+  ]
+}

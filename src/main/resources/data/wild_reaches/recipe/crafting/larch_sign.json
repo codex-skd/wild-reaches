@@ -1,0 +1,22 @@
+{
+  "key": {
+    "#": "minecraft:stick",
+    "P": "wild_reaches:larch_planks"
+  },
+  "pattern": [
+    "PPP",
+    "PPP",
+    " # "
+  ],
+  "result": {
+    "count": 3,
+    "id": "wild_reaches:larch_sign"
+  },
+  "type": "minecraft:crafting_shaped",
+  "fabric:load_conditions": [
+    {
+      "condition": "wild_reaches:config",
+      "config": "wild_reaches:larch"
+    }
+  ]
+}
