@@ -1,0 +1,49 @@
+{
+  "advancements": [
+    {
+      "criteria": {
+        "has_hanging_moss": {
+          "conditions": {
+            "items": [
+              {
+                "items": "wild_reaches:hanging_moss"
+              }
+            ]
+          },
+          "trigger": "minecraft:inventory_changed"
+        },
+        "has_the_recipe": {
+          "conditions": {
+            "recipe": "wild_reaches:crafting/mossy_gravel_from_hanging_moss"
+          },
+          "trigger": "minecraft:recipe_unlocked"
+        }
+      },
+      "forge:condition": {
+        "type": "forge:and",
+        "values": [
+          {
+            "config": "wild_reaches:mossy_gravel",
+            "type": "wild_reaches:config"
+          },
+          {
+            "config": "wild_reaches:hanging_moss",
+            "type": "wild_reaches:config"
+          }
+        ]
+      },
+      "parent": "minecraft:recipes/root",
+      "requirements": [
+        [
+          "has_hanging_moss",
+          "has_the_recipe"
+        ]
+      ],
+      "rewards": {
+        "recipes": [
+          "wild_reaches:crafting/mossy_gravel_from_hanging_moss"
+        ]
+      }
+    }
+  ]
+}

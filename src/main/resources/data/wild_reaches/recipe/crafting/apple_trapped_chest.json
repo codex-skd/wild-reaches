@@ -1,0 +1,36 @@
+{
+  "forge:condition": {
+    "type": "forge:and",
+    "values": [
+      {
+        "config": "wild_reaches:apple",
+        "type": "wild_reaches:config"
+      },
+      {
+        "type": "forge:or",
+        "values": [
+          {
+            "modid": "quark",
+            "type": "forge:mod_loaded"
+          },
+          {
+            "modid": "woodworks",
+            "type": "forge:mod_loaded"
+          }
+        ]
+      }
+    ]
+  },
+  "ingredients": [
+    {
+      "item": "wild_reaches:apple_chest"
+    },
+    {
+      "item": "minecraft:tripwire_hook"
+    }
+  ],
+  "result": {
+    "id": "wild_reaches:apple_trapped_chest"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

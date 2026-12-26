@@ -1,0 +1,17 @@
+{
+  "forge:condition": {
+    "config": "wild_reaches:arctic_flowers",
+    "type": "wild_reaches:config"
+  },
+  "group": "pink_dye",
+  "ingredients": [
+    {
+      "item": "wild_reaches:fireweed"
+    }
+  ],
+  "result": {
+    "count": 2,
+    "id": "minecraft:pink_dye"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

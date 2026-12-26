@@ -1,0 +1,24 @@
+{
+  "forge:condition": {
+    "config": "wild_reaches:apple",
+    "type": "wild_reaches:config"
+  },
+  "key": {
+    "#": {
+      "item": "minecraft:stick"
+    },
+    "P": {
+      "item": "wild_reaches:apple_planks"
+    }
+  },
+  "pattern": [
+    "PPP",
+    "PPP",
+    " # "
+  ],
+  "result": {
+    "count": 3,
+    "id": "wild_reaches:apple_sign"
+  },
+  "type": "minecraft:crafting_shaped"
+}

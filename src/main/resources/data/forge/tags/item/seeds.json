@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#c:seeds/sour_berries",
+      "required": false
+    }
+  ]
+}

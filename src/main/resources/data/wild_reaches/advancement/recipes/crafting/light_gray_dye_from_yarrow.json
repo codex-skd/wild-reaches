@@ -1,0 +1,40 @@
+{
+  "advancements": [
+    {
+      "criteria": {
+        "has_the_recipe": {
+          "conditions": {
+            "recipe": "wild_reaches:crafting/light_gray_dye_from_yarrow"
+          },
+          "trigger": "minecraft:recipe_unlocked"
+        },
+        "has_yarrow": {
+          "conditions": {
+            "items": [
+              {
+                "items": "wild_reaches:yarrow"
+              }
+            ]
+          },
+          "trigger": "minecraft:inventory_changed"
+        }
+      },
+      "forge:condition": {
+        "config": "wild_reaches:field_flowers",
+        "type": "wild_reaches:config"
+      },
+      "parent": "minecraft:recipes/root",
+      "requirements": [
+        [
+          "has_yarrow",
+          "has_the_recipe"
+        ]
+      ],
+      "rewards": {
+        "recipes": [
+          "wild_reaches:crafting/light_gray_dye_from_yarrow"
+        ]
+      }
+    }
+  ]
+}

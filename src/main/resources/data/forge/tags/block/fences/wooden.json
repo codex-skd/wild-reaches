@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "wild_reaches:apple_fence",
+    "wild_reaches:hazel_fence",
+    "wild_reaches:larch_fence",
+    "wild_reaches:ginkgo_fence"
+  ]
+}

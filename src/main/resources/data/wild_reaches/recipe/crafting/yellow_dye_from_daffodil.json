@@ -1,0 +1,16 @@
+{
+  "forge:condition": {
+    "config": "wild_reaches:field_flowers",
+    "type": "wild_reaches:config"
+  },
+  "group": "yellow_dye",
+  "ingredients": [
+    {
+      "item": "wild_reaches:daffodil"
+    }
+  ],
+  "result": {
+    "id": "minecraft:yellow_dye"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

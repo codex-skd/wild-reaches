@@ -1,0 +1,6 @@
+{
+  "parent": "wild_reaches:block/vertical_planks",
+  "textures": {
+    "all": "wild_reaches:block/apple_planks"
+  }
+}

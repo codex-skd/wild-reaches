@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "wild_reaches:apple_leaves",
+    "wild_reaches:hazel_leaves",
+    "wild_reaches:larch_leaves",
+    "wild_reaches:ginkgo_leaves",
+    "wild_reaches:blossoming_apple_leaves"
+  ]
+}

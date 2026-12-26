@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "minecraft:flower_forest"
+  ],
+  "features": "wild_reaches:sweet_peas",
+  "step": "vegetal_decoration",
+  "forge:condition": {
+    "config": "wild_reaches:sweet_peas",
+    "type": "wild_reaches:config"
+  }
+}

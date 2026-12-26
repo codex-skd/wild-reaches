@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=upper": {
+      "model": "wild_reaches:block/oleander_top"
+    },
+    "half=lower": {
+      "model": "wild_reaches:block/oleander_bottom"
+    }
+  }
+}

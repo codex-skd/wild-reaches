@@ -1,0 +1,16 @@
+{
+  "forge:condition": {
+    "config": "wild_reaches:hazel",
+    "type": "wild_reaches:config"
+  },
+  "ingredients": [
+    {
+      "tag": "wild_reaches:hazel_logs"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "wild_reaches:hazel_planks"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

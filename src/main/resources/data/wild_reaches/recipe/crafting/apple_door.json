@@ -1,0 +1,21 @@
+{
+  "forge:condition": {
+    "config": "wild_reaches:apple",
+    "type": "wild_reaches:config"
+  },
+  "key": {
+    "P": {
+      "item": "wild_reaches:apple_planks"
+    }
+  },
+  "pattern": [
+    "PP",
+    "PP",
+    "PP"
+  ],
+  "result": {
+    "count": 3,
+    "id": "wild_reaches:apple_door"
+  },
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,24 @@
+{
+  "forge:condition": {
+    "config": "wild_reaches:hazel",
+    "type": "wild_reaches:config"
+  },
+  "key": {
+    "#": {
+      "item": "minecraft:stick"
+    },
+    "P": {
+      "item": "wild_reaches:hazel_planks"
+    }
+  },
+  "pattern": [
+    "PPP",
+    "PPP",
+    " # "
+  ],
+  "result": {
+    "count": 3,
+    "id": "wild_reaches:hazel_sign"
+  },
+  "type": "minecraft:crafting_shaped"
+}

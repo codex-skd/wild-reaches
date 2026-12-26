@@ -1,0 +1,17 @@
+{
+  "forge:condition": {
+    "config": "wild_reaches:savanna_flowers",
+    "type": "wild_reaches:config"
+  },
+  "group": "pink_dye",
+  "ingredients": [
+    {
+      "item": "wild_reaches:oleander"
+    }
+  ],
+  "result": {
+    "count": 2,
+    "id": "minecraft:pink_dye"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

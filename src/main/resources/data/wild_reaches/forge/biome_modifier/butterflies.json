@@ -1,0 +1,14 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#wild_reaches:spawns_butterflies",
+  "spawners": {
+    "type": "wild_reaches:butterfly",
+    "weight": 10,
+    "minCount": 4,
+    "maxCount": 8
+  },
+  "forge:condition": {
+    "type": "wild_reaches:config",
+    "config": "wild_reaches:butterflies"
+  }
+}

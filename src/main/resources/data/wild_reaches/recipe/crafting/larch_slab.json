@@ -1,0 +1,19 @@
+{
+  "forge:condition": {
+    "config": "wild_reaches:larch",
+    "type": "wild_reaches:config"
+  },
+  "key": {
+    "P": {
+      "item": "wild_reaches:larch_planks"
+    }
+  },
+  "pattern": [
+    "PPP"
+  ],
+  "result": {
+    "count": 6,
+    "id": "wild_reaches:larch_slab"
+  },
+  "type": "minecraft:crafting_shaped"
+}

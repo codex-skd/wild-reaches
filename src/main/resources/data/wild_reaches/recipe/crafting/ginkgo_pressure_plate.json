@@ -1,0 +1,18 @@
+{
+  "forge:condition": {
+    "config": "wild_reaches:ginkgo",
+    "type": "wild_reaches:config"
+  },
+  "key": {
+    "P": {
+      "item": "wild_reaches:ginkgo_planks"
+    }
+  },
+  "pattern": [
+    "PP"
+  ],
+  "result": {
+    "id": "wild_reaches:ginkgo_pressure_plate"
+  },
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,16 @@
+{
+  "forge:condition": {
+    "config": "wild_reaches:lotus",
+    "type": "wild_reaches:config"
+  },
+  "group": "light_gray_dye",
+  "ingredients": [
+    {
+      "item": "wild_reaches:yellow_lotus"
+    }
+  ],
+  "result": {
+    "id": "minecraft:light_gray_dye"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,16 @@
+{
+  "forge:condition": {
+    "config": "wild_reaches:forest_flowers",
+    "type": "wild_reaches:config"
+  },
+  "group": "purple_dye",
+  "ingredients": [
+    {
+      "item": "wild_reaches:purple_primrose"
+    }
+  ],
+  "result": {
+    "id": "minecraft:purple_dye"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

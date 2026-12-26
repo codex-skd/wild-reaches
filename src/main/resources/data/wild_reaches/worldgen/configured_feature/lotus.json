@@ -1,0 +1,89 @@
+{
+  "type": "minecraft:random_patch",
+  "config": {
+    "feature": {
+      "feature": {
+        "type": "minecraft:simple_block",
+        "config": {
+          "to_place": {
+            "type": "minecraft:weighted_state_provider",
+            "entries": [
+              {
+                "data": {
+                  "Name": "minecraft:lily_pad"
+                },
+                "weight": 4
+              },
+              {
+                "data": {
+                  "Name": "wild_reaches:pink_lotus"
+                },
+                "weight": 1
+              },
+              {
+                "data": {
+                  "Name": "wild_reaches:white_lotus"
+                },
+                "weight": 1
+              },
+              {
+                "data": {
+                  "Name": "wild_reaches:yellow_lotus"
+                },
+                "weight": 1
+              },
+              {
+                "data": {
+                  "Name": "wild_reaches:small_lilypad",
+                  "Properties": {
+                    "lily_pads": "1"
+                  }
+                },
+                "weight": 1
+              },
+              {
+                "data": {
+                  "Name": "wild_reaches:small_lilypad",
+                  "Properties": {
+                    "lily_pads": "2"
+                  }
+                },
+                "weight": 1
+              },
+              {
+                "data": {
+                  "Name": "wild_reaches:small_lilypad",
+                  "Properties": {
+                    "lily_pads": "3"
+                  }
+                },
+                "weight": 1
+              },
+              {
+                "data": {
+                  "Name": "wild_reaches:small_lilypad",
+                  "Properties": {
+                    "lily_pads": "4"
+                  }
+                },
+                "weight": 1
+              }
+            ]
+          }
+        }
+      },
+      "placement": [
+        {
+          "type": "minecraft:block_predicate_filter",
+          "predicate": {
+            "type": "minecraft:matching_blocks",
+            "blocks": "minecraft:air"
+          }
+        }
+      ]
+    },
+    "tries": 10,
+    "xz_spread": 7,
+    "y_spread": 3
+  }
+}

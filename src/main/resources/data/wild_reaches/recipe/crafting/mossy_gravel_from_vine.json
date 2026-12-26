@@ -1,0 +1,18 @@
+{
+  "forge:condition": {
+    "config": "wild_reaches:mossy_gravel",
+    "type": "wild_reaches:config"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:gravel"
+    },
+    {
+      "item": "minecraft:vine"
+    }
+  ],
+  "result": {
+    "id": "wild_reaches:mossy_gravel"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

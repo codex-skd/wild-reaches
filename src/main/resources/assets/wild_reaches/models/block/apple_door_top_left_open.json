@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_top_left_open",
+  "textures": {
+    "bottom": "wild_reaches:block/apple_door_bottom",
+    "top": "wild_reaches:block/apple_door_top"
+  }
+}

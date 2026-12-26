@@ -1,0 +1,40 @@
+{
+  "advancements": [
+    {
+      "criteria": {
+        "has_larch_planks": {
+          "conditions": {
+            "items": [
+              {
+                "items": "wild_reaches:larch_planks"
+              }
+            ]
+          },
+          "trigger": "minecraft:inventory_changed"
+        },
+        "has_the_recipe": {
+          "conditions": {
+            "recipe": "wild_reaches:crafting/larch_fence"
+          },
+          "trigger": "minecraft:recipe_unlocked"
+        }
+      },
+      "forge:condition": {
+        "config": "wild_reaches:larch",
+        "type": "wild_reaches:config"
+      },
+      "parent": "minecraft:recipes/root",
+      "requirements": [
+        [
+          "has_larch_planks",
+          "has_the_recipe"
+        ]
+      ],
+      "rewards": {
+        "recipes": [
+          "wild_reaches:crafting/larch_fence"
+        ]
+      }
+    }
+  ]
+}

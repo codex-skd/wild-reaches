@@ -1,0 +1,19 @@
+{
+  "forge:condition": {
+    "config": "wild_reaches:ginkgo",
+    "type": "wild_reaches:config"
+  },
+  "key": {
+    "P": {
+      "item": "wild_reaches:ginkgo_planks"
+    }
+  },
+  "pattern": [
+    "P P",
+    "PPP"
+  ],
+  "result": {
+    "id": "wild_reaches:ginkgo_boat"
+  },
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,25 @@
+{
+  "forge:condition": {
+    "config": "wild_reaches:hazel",
+    "type": "wild_reaches:config"
+  },
+  "ingredients": [
+    {
+      "item": "wild_reaches:hazelnut"
+    },
+    {
+      "item": "wild_reaches:hazelnut"
+    },
+    {
+      "item": "wild_reaches:hazelnut"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    }
+  ],
+  "result": {
+    "count": 3,
+    "id": "wild_reaches:candied_hazelnut"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

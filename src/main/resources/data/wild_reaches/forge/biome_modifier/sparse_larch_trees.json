@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#wild_reaches:alpine_biomes",
+  "features": "wild_reaches:sparse_larch_trees",
+  "step": "vegetal_decoration",
+  "forge:condition": {
+    "type": "wild_reaches:config",
+    "config": "wild_reaches:larch"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "side": "wild_reaches:block/ginkgo_planks",
+    "bottom": "wild_reaches:block/ginkgo_planks",
+    "top": "wild_reaches:block/ginkgo_planks"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "forge:condition": {
+    "type": "forge:and",
+    "values": [
+      {
+        "config": "wild_reaches:ginkgo",
+        "type": "wild_reaches:config"
+      },
+      {
+        "type": "forge:or",
+        "values": [
+          {
+            "modid": "quark",
+            "type": "forge:mod_loaded"
+          },
+          {
+            "modid": "woodworks",
+            "type": "forge:mod_loaded"
+          }
+        ]
+      }
+    ]
+  },
+  "key": {
+    "P": {
+      "item": "wild_reaches:ginkgo_planks"
+    }
+  },
+  "pattern": [
+    "PPP",
+    "P P",
+    "PPP"
+  ],
+  "result": {
+    "id": "wild_reaches:ginkgo_chest"
+  },
+  "type": "minecraft:crafting_shaped"
+}

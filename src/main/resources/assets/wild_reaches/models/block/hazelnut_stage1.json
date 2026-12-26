@@ -1,0 +1,6 @@
+{
+	"parent": "wild_reaches:block/hazelnut",
+	"textures": {
+		"nut": "wild_reaches:block/hazelnut_stage1"
+	}
+}

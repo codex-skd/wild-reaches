@@ -1,0 +1,17 @@
+{
+  "ingredients": [
+    {
+      "item": "wild_reaches:sour_berries"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    }
+  ],
+  "result": {
+    "id": "wild_reaches:sour_berry_jam"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

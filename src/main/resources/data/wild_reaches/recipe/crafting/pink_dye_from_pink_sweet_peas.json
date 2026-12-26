@@ -1,0 +1,16 @@
+{
+  "forge:condition": {
+    "config": "wild_reaches:sweet_peas",
+    "type": "wild_reaches:config"
+  },
+  "group": "pink_dye",
+  "ingredients": [
+    {
+      "item": "wild_reaches:pink_sweet_peas"
+    }
+  ],
+  "result": {
+    "id": "minecraft:pink_dye"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

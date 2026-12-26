@@ -1,0 +1,6 @@
+{
+  "parent": "wild_reaches:block/flowering_grass_base",
+  "textures": {
+    "flowers": "wild_reaches:block/flowering_grass_overlay"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "forge:condition": {
+    "config": "wild_reaches:savanna_flowers",
+    "type": "wild_reaches:config"
+  },
+  "group": "purple_dye",
+  "ingredients": [
+    {
+      "item": "wild_reaches:sage"
+    }
+  ],
+  "result": {
+    "count": 2,
+    "id": "minecraft:purple_dye"
+  },
+  "type": "minecraft:crafting_shapeless"
+}

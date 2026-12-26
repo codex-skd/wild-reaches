@@ -1,0 +1,20 @@
+{
+  "forge:condition": {
+    "config": "wild_reaches:hazel",
+    "type": "wild_reaches:config"
+  },
+  "key": {
+    "L": {
+      "item": "wild_reaches:hazel_log"
+    }
+  },
+  "pattern": [
+    "LL",
+    "LL"
+  ],
+  "result": {
+    "count": 3,
+    "id": "wild_reaches:hazel_wood"
+  },
+  "type": "minecraft:crafting_shaped"
+}
